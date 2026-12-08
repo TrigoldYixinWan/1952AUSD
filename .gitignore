@@ -1,0 +1,41 @@
+# Environments & OS artifacts
+.venv_vjepa/
+.venv*/
+**/__pycache__/
+*.py[cod]
+*.log
+MUJOCO_LOG.TXT
+.DS_Store
+Thumbs.db
+*.tar.gz
+*.zip
+
+# Secrets & credentials (NEVER commit)
+data/annotations/access_tokens.json
+**/*access_tokens*.json
+.env
+.env.*
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+
+# Upstream clones, binaries & large model checkpoints
+MERTA/
+DISCO-DANCE/
+annotator/bin/
+models/*
+!models/vjepa2-vitl-fpc64-256/
+models/vjepa2-vitl-fpc64-256/*
+!models/vjepa2-vitl-fpc64-256/verify_vjepa2.json
+
+# Heavy local datasets, V-JEPA caches, MuJoCo assets & intermediate renders
+data/raw/
+data/organized/
+data/vjepa_cache/
+data/vjepa_cache_v3/
+data/assets/
+data/renders/*
+!data/renders/v3_multi_embodiment/
+data/renders/v3_multi_embodiment/*
+!data/renders/v3_multi_embodiment/preview_6_robots.png

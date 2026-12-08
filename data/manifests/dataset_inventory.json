@@ -1,0 +1,128 @@
+{
+  "quadruped": {
+    "total_entries": 380,
+    "usd_pool_entries": 359,
+    "total_size_mb": 6438.56,
+    "by_dataset": {
+      "AMP_for_hardware": 3,
+      "ExORL_quadruped": 200,
+      "LocoMuJoCo_v0.4.1": 5,
+      "OGBench": 2,
+      "kine2go": 10,
+      "kine2go_perturbed": 160
+    },
+    "by_split": {
+      "calib": 18,
+      "excluded": 21,
+      "reference": 97,
+      "test": 34,
+      "train": 210
+    },
+    "by_regime": {
+      "mixed_needs_5metric_prescreen": 200,
+      "steady": 14,
+      "steady_only": 3,
+      "transitional": 1,
+      "transitional_navigation": 2,
+      "transitional_or_perturbed": 160
+    }
+  },
+  "humanoid": {
+    "total_entries": 887,
+    "usd_pool_entries": 232,
+    "total_size_mb": 8419.73,
+    "by_dataset": {
+      "100STYLE": 810,
+      "MoCapAct_sample_small": 18,
+      "OGBench": 2,
+      "Unitree_LAFAN1": 28,
+      "Unitree_LAFAN1_G1_Quarantine": 14,
+      "openhe_g1_retargeted": 15
+    },
+    "by_split": {
+      "calib": 27,
+      "excluded": 626,
+      "held_out_target_eval_only": 29,
+      "reference": 42,
+      "test": 42,
+      "train": 121
+    },
+    "by_regime": {
+      "held_out_eval_only": 29,
+      "mixed_physics_needs_prescreen": 18,
+      "steady": 700,
+      "steady_and_natural_transitions_needs_prescreen": 28,
+      "transitional": 110,
+      "transitional_navigation": 2
+    }
+  },
+  "audit": {
+    "anti_leakage_passed": true,
+    "unique_source_takes": 437,
+    "tier_a_hash_checks": {
+      "g1/walk1_subject1.csv": {
+        "matched": true,
+        "actual": "68c7887438e94f1f3d9ebacd3a8ce59251a22c7b05129a0f5d7cacaedc48c28d",
+        "expected": "68c7887438e94f1f3d9ebacd3a8ce59251a22c7b05129a0f5d7cacaedc48c28d"
+      },
+      "h1/walk1_subject1.csv": {
+        "matched": true,
+        "actual": "539586b61812dd8d0b4761aadd0ec76fbb5e4d820a51063b85d8ecc5a3ed9297",
+        "expected": "539586b61812dd8d0b4761aadd0ec76fbb5e4d820a51063b85d8ecc5a3ed9297"
+      },
+      "amp/trot0.txt": {
+        "matched": true,
+        "actual": "1c87e643e88c0730575884593bc6bee22815924eac09232d67e2eeb7d044d231",
+        "expected": "1c87e643e88c0730575884593bc6bee22815924eac09232d67e2eeb7d044d231"
+      },
+      "amp/pace1.txt": {
+        "matched": true,
+        "actual": "b848f2ddb0ff48a845d7b3856e9cd9149af5963458953fa7396636c458021016",
+        "expected": "b848f2ddb0ff48a845d7b3856e9cd9149af5963458953fa7396636c458021016"
+      },
+      "amp/hopturn.txt": {
+        "matched": true,
+        "actual": "f9e20eb3641005fa83062bb249bdd6272bbf439d13ed951f656b35ba004ad508",
+        "expected": "f9e20eb3641005fa83062bb249bdd6272bbf439d13ed951f656b35ba004ad508"
+      },
+      "loco/mini_walk_straight.npz": {
+        "matched": true,
+        "actual": "e631a248c45bbc182392147ad38b0c62ab8eac81fc212605ccdf04b7a1a421db",
+        "expected": "e631a248c45bbc182392147ad38b0c62ab8eac81fc212605ccdf04b7a1a421db"
+      }
+    }
+  },
+  "selected_100style_groups": {
+    "smooth_low_impact": [
+      "ArmsBySide",
+      "Neutral",
+      "Proud",
+      "StartStop"
+    ],
+    "agile_energetic": [
+      "BigSteps",
+      "HighKnees",
+      "Lunge",
+      "March",
+      "Rushed",
+      "Skip",
+      "Strutting"
+    ],
+    "cautious_stable": [
+      "Balance",
+      "BentKnees",
+      "Crouched",
+      "Quail",
+      "WideLegs"
+    ],
+    "suboptimal_or_asymmetric": [
+      "DragLeftLeg",
+      "DragRightLeg",
+      "LimpLeft",
+      "LimpRight",
+      "Old",
+      "SlideFeet",
+      "Stiff"
+    ]
+  }
+}

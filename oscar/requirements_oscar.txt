@@ -1,0 +1,11 @@
+transformers>=5.0
+mujoco>=4.1.0
+av
+opencv-python-headless
+matplotlib
+numpy
+pillow
+safetensors
+accelerate
+huggingface-hub
+scipy

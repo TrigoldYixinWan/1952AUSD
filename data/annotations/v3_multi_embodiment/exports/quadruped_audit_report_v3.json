@@ -1,0 +1,221 @@
+{
+  "anti_leakage": {
+    "manifest_clips": 720,
+    "indexed_quadruped_clips": 360,
+    "mask_shape": [
+      720,
+      16,
+      16,
+      16
+    ],
+    "unique_takes": {
+      "train": 155,
+      "reference": 24,
+      "calib": 24,
+      "test": 52
+    },
+    "source_take_intersections": {
+      "train/reference": [],
+      "train/calib": [],
+      "train/test": [],
+      "reference/calib": [],
+      "reference/test": [],
+      "calib/test": []
+    },
+    "forbidden_hits": 0,
+    "forbidden_tokens": [
+      "anymal",
+      "unitree_a1",
+      "unitree_g1",
+      "dmc",
+      "spot",
+      "mocapact",
+      "exorl"
+    ],
+    "missing_index_ids": 0,
+    "missing_mask_ids": 0
+  },
+  "annotators": {
+    "ann_01": {
+      "count": 500,
+      "median_elapsed_sec": 2.0149999999999997,
+      "fast_click_count": 86,
+      "label_counts": {
+        "0.5": 66,
+        "0.0": 133,
+        "1.0": 219,
+        "both_bad": 82
+      },
+      "flip_repeat": {
+        "count": 25,
+        "agree": 17,
+        "checked": 25,
+        "rate": 0.68
+      },
+      "train_graph": {
+        "strict_edges": 176,
+        "directed_two_step_paths": 81,
+        "transitive_closures": 2,
+        "three_cycles": 0,
+        "comparable_paths": 2,
+        "transitivity": 1.0
+      }
+    },
+    "ann_02": {
+      "count": 500,
+      "median_elapsed_sec": 1.73,
+      "fast_click_count": 150,
+      "label_counts": {
+        "0.0": 204,
+        "1.0": 196,
+        "0.5": 93,
+        "both_bad": 7
+      },
+      "flip_repeat": {
+        "count": 25,
+        "agree": 24,
+        "checked": 25,
+        "rate": 0.96
+      },
+      "train_graph": {
+        "strict_edges": 210,
+        "directed_two_step_paths": 110,
+        "transitive_closures": 2,
+        "three_cycles": 0,
+        "comparable_paths": 2,
+        "transitivity": 1.0
+      }
+    },
+    "ann_03": {
+      "count": 500,
+      "median_elapsed_sec": 1.56,
+      "fast_click_count": 153,
+      "label_counts": {
+        "0.0": 168,
+        "1.0": 221,
+        "0.5": 98,
+        "both_bad": 13
+      },
+      "flip_repeat": {
+        "count": 25,
+        "agree": 20,
+        "checked": 25,
+        "rate": 0.8
+      },
+      "train_graph": {
+        "strict_edges": 206,
+        "directed_two_step_paths": 84,
+        "transitive_closures": 3,
+        "three_cycles": 0,
+        "comparable_paths": 3,
+        "transitivity": 1.0
+      }
+    }
+  },
+  "shared": {
+    "calib": {
+      "pairs": 75,
+      "fleiss_kappa": 0.42219139264419386,
+      "exact_3way_count": 35,
+      "exact_3way_rate": 0.4666666666666667,
+      "consensus_2of3_count": 68,
+      "consensus_2of3_rate": 0.9066666666666666,
+      "ambiguous_count": 7,
+      "pairwise_cohen_kappa": {
+        "ann_01_ann_02": 0.42806304016268426,
+        "ann_01_ann_03": 0.3261791864237584,
+        "ann_02_ann_03": 0.5623784384551264
+      },
+      "binary_direction_agree": 114,
+      "binary_direction_checked": 137,
+      "binary_direction_rate": 0.8321167883211679,
+      "incomplete_vote_triples": 0
+    },
+    "test": {
+      "pairs": 150,
+      "fleiss_kappa": 0.5763796842993132,
+      "exact_3way_count": 93,
+      "exact_3way_rate": 0.62,
+      "consensus_2of3_count": 139,
+      "consensus_2of3_rate": 0.9266666666666666,
+      "ambiguous_count": 11,
+      "pairwise_cohen_kappa": {
+        "ann_01_ann_02": 0.5045253352711897,
+        "ann_01_ann_03": 0.5218806029616841,
+        "ann_02_ann_03": 0.7192374350086653
+      },
+      "binary_direction_agree": 263,
+      "binary_direction_checked": 274,
+      "binary_direction_rate": 0.9598540145985401,
+      "incomplete_vote_triples": 0
+    },
+    "combined": {
+      "pairs": 225,
+      "fleiss_kappa": 0.539243212611406,
+      "exact_3way_count": 128,
+      "exact_3way_rate": 0.5688888888888889,
+      "consensus_2of3_count": 207,
+      "consensus_2of3_rate": 0.92,
+      "ambiguous_count": 18,
+      "pairwise_cohen_kappa": {
+        "ann_01_ann_02": 0.49379903821817267,
+        "ann_01_ann_03": 0.46366241947841885,
+        "ann_02_ann_03": 0.6804166420074569
+      },
+      "binary_direction_agree": 377,
+      "binary_direction_checked": 411,
+      "binary_direction_rate": 0.9172749391727494,
+      "incomplete_vote_triples": 0
+    }
+  },
+  "input_sha256": {
+    "v3_multi_embodiment_clips.jsonl": "1732df1e7fa662b2814c43cd7a0e91ac3a3f295c41f7d9f00ff87399e2138eb7",
+    "quadruped_vjepa_v3_index.jsonl": "24d4235274ab9ed684016e42d6315b36b8dbaa330f49c801d0094d24b55cb85b",
+    "masks_v3.npz": "22e14079149eb56d4294eaafe00944d2af826bfde9bff3d78487134adb32c915",
+    "quadruped_ann_01_preferences_v3.jsonl": "8ad30560169378a3941913179fa5b115e3562b899b6e4fe61b6b6e0a3c0f9fce",
+    "quadruped_ann_02_preferences_v3.jsonl": "06b263c8bfe8e1d984f2f221d2c48ae052512eb776fed699931dd8dbb37e5a7a",
+    "quadruped_ann_03_preferences_v3.jsonl": "1b335dab64b4c25148aa9da6e14778be270dc5d269f60aeac709ba6ddf9cb636"
+  },
+  "exports": {
+    "train": 750,
+    "calib": 68,
+    "test": 139,
+    "merged": 957
+  },
+  "anchors": {
+    "steady": 12,
+    "transitional": 6
+  },
+  "export_label_counts": {
+    "train": {
+      "0.0": 281,
+      "0.5": 108,
+      "both_bad": 50,
+      "1.0": 311
+    },
+    "calib": {
+      "0.5": 16,
+      "1.0": 17,
+      "0.0": 35
+    },
+    "test": {
+      "1.0": 76,
+      "0.5": 26,
+      "0.0": 33,
+      "both_bad": 4
+    },
+    "merged": {
+      "0.0": 349,
+      "0.5": 150,
+      "both_bad": 54,
+      "1.0": 404
+    }
+  },
+  "export_sha256": {
+    "quadruped_calib_v3.jsonl": "280d9d6f1e1f7c0664303bd506fbfb1a25c42bc194547ca352a102ef18173d3d",
+    "quadruped_merged_v3.jsonl": "528c63c4b52b30d20e826756374728d5a4d14c3659a85b89d484e70415bd4fed",
+    "quadruped_reference_anchors_v3.json": "588fa5449f4269d3cf566f45ada9497a1352712583b589dcc05779919f89dcb9",
+    "quadruped_test_v3.jsonl": "60a434dcd65c398f4c62c6b8d195382e91764ee12e089129310603a0e7881127",
+    "quadruped_train_v3.jsonl": "b188e1fbdaf4f69618183d98ff7c61e80f4a6c10bae3467829611a08fc25d2fe"
+  }
+}

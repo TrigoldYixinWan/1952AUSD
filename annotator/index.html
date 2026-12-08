@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PLUSD Annotator</title>
+<style>
+  :root {
+    --bg: #0f1116;
+    --panel: #171b24;
+    --panel-2: #1e2430;
+    --border: #2a3140;
+    --text: #edf1f7;
+    --muted: #93a0b4;
+    --blue: #4f8cff;
+    --green: #2fc48d;
+    --amber: #eab308;
+    --red: #ef4444;
+    --purple: #a78bfa;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  button, select, input { font: inherit; color: inherit; }
+  [hidden] { display: none !important; }
+
+  .app {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 12px 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* Header */
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(79, 140, 255, 0.16);
+    color: #93b8ff;
+    border: 1px solid rgba(79, 140, 255, 0.35);
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .seg {
+    display: inline-flex;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 2px;
+    gap: 2px;
+  }
+  .seg button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12.5px;
+    font-weight: 600;
+  }
+  .seg button.active {
+    background: var(--panel-2);
+    color: var(--text);
+  }
+  select.ctrl-select, button.ctrl-btn {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  button.ctrl-btn:hover, select.ctrl-select:hover {
+    border-color: #46536e;
+  }
+
+  /* Progress & Context */
+  .status-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 12px;
+  }
+  .prog-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1 1 320px;
+  }
+  .prog-bar {
+    flex: 1;
+    min-width: 120px;
+    height: 7px;
+    background: var(--bg);
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .prog-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--blue), var(--green));
+    transition: width 0.2s ease;
+  }
+  .prog-text {
+    font-size: 12.5px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .prog-text strong { color: var(--text); }
+  .stage-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .stage-pill {
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+  }
+
+  .team-strip {
+    display: flex;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 11.5px;
+  }
+  .team-dot { color: var(--muted); }
+  .team-dot.online { color: var(--green); }
+  .shared-count { margin-left: 4px; }
+  .warning {
+    padding: 8px 12px;
+    border: 1px solid rgba(234, 179, 8, 0.45);
+    border-radius: 10px;
+    background: rgba(234, 179, 8, 0.09);
+    color: #f5cf68;
+    font-size: 13px;
+  }
+  .sign-out { color: var(--muted); }
+
+  .criteria-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--panel);
+    font-size: 13px;
+  }
+  .criteria-banner.steady {
+    border-color: rgba(47, 196, 141, 0.4);
+    background: rgba(47, 196, 141, 0.08);
+  }
+  .criteria-banner.transitional {
+    border-color: rgba(234, 179, 8, 0.45);
+    background: rgba(234, 179, 8, 0.09);
+  }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-right: 8px;
+    background: rgba(255, 255, 255, 0.09);
+  }
+  .pair-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .time-pill {
+    min-width: 7.8em;
+    padding: 2px 7px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--muted);
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+  }
+
+  /* Arena */
+  .arena {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  @media (max-width: 820px) {
+    .arena { grid-template-columns: 1fr; }
+  }
+  .card {
+    background: var(--panel);
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: border-color 0.14s ease, transform 0.1s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  .card:hover { border-color: var(--blue); }
+  .card.flash { border-color: var(--green); }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .key-hint {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--muted);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 2px 7px;
+  }
+  .video-box {
+    position: relative;
+    background: #07090d;
+    aspect-ratio: 1 / 1;
+    max-height: 460px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    background: #07090d;
+  }
+  .playback-track {
+    position: absolute;
+    inset: auto 0 0;
+    height: 2px;
+    background: rgba(15, 17, 22, 0.55);
+    pointer-events: none;
+  }
+  .playback-fill {
+    height: 100%;
+    background: #93b8ff;
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+
+  /* Action Bar */
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 12px;
+  }
+  .act {
+    border: 1px solid var(--border);
+    background: var(--panel-2);
+    border-radius: 9px;
+    padding: 9px 14px;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: border-color 0.12s ease, background 0.12s ease;
+  }
+  .act:hover:not(:disabled) { border-color: #5b6a8a; background: #262e3e; }
+  .act:disabled { opacity: 0.45; cursor: not-allowed; }
+  .act.left:hover:not(:disabled), .act.right:hover:not(:disabled) { border-color: var(--blue); }
+  .act.tie:hover:not(:disabled) { border-color: var(--green); }
+  .act.bad:hover:not(:disabled) { border-color: var(--red); }
+  .act.skip:hover:not(:disabled) { border-color: var(--amber); }
+  .kbd {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 5px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: var(--muted);
+  }
+  .footer-hint {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--muted);
+    padding: 0 4px;
+  }
+  .toast {
+    min-height: 18px;
+    color: #93b8ff;
+    font-weight: 600;
+  }
+
+  /* Done Screen */
+  .done-box {
+    display: none;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 40px 24px;
+    text-align: center;
+  }
+  .done-box h2 { margin: 0 0 8px; }
+  .done-box p { color: var(--muted); margin: 0 0 18px; }
+
+  /* Modals */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 7, 11, 0.75);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 50;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    width: 100%;
+    max-width: 720px;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  .modal-head h3 { margin: 0; font-size: 16px; }
+  .modal-body { font-size: 13.5px; line-height: 1.55; color: #d7dfec; }
+  .modal-body ul { padding-left: 18px; margin: 8px 0 12px; }
+  .login-screen {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 16px;
+  }
+  .login-panel { max-width: 380px; }
+  .login-panel h1 { font-size: 20px; margin: 0 0 14px; }
+  .login-panel label { display: block; margin-bottom: 6px; font-size: 13px; color: var(--muted); }
+  .text-input {
+    width: 100%;
+    min-width: 0;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .login-panel .ctrl-btn { margin-top: 10px; }
+  .login-error { margin: 8px 0 0; color: #fca5a5; font-size: 13px; }
+  .login-error:empty { display: none; }
+  .link-row { margin: 0 0 12px; }
+  .link-copy { display: flex; gap: 8px; margin: 4px 0; }
+  .raw-token { color: var(--muted); overflow-wrap: anywhere; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 12.5px;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 6px 8px;
+    text-align: left;
+  }
+  th { background: var(--bg); color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="login-screen" id="loginScreen" hidden>
+  <form class="modal login-panel" id="loginForm">
+    <h1>Access Code Login</h1>
+    <label for="accessCode">Access code or magic link</label>
+    <input id="accessCode" class="text-input" type="password" required autocomplete="off" spellcheck="false" />
+    <p class="login-error" id="loginError" role="alert"></p>
+    <button class="ctrl-btn" id="loginBtn" type="submit">Sign In</button>
+  </form>
+</main>
+<div class="app" id="app" hidden>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <span>PLUSD Annotator</span>
+      <span class="badge">v3.0</span>
+    </div>
+
+    <div class="controls">
+      <div class="seg" id="morphTabs">
+        <button data-morph="quadruped" class="active">Quadruped</button>
+        <button data-morph="humanoid">Humanoid</button>
+      </div>
+
+      <span id="annBadge" class="badge" title="Locked to your annotator account" hidden></span>
+      <select id="annSelect" class="ctrl-select" title="Annotator" hidden>
+        <option value="ann_01">ann_01</option>
+        <option value="ann_02">ann_02</option>
+        <option value="ann_03">ann_03</option>
+      </select>
+
+      <div class="seg" id="stageTabs">
+        <button data-stage="all" class="active">All</button>
+        <button data-stage="steady">Steady</button>
+        <button data-stage="transitional">Transitional</button>
+      </div>
+
+      <button id="speedBtn" class="ctrl-btn" title="Toggle playback speed (X)">1.0x</button>
+      <button id="guideBtn" class="ctrl-btn">Guide</button>
+      <button id="auditBtn" class="ctrl-btn" hidden>Audit</button>
+      <button id="linksBtn" class="ctrl-btn" hidden>Links</button>
+      <button id="signOutBtn" class="ctrl-btn sign-out">Sign Out</button>
+    </div>
+  </header>
+
+  <!-- Progress -->
+  <section class="status-strip">
+    <div class="prog-wrap">
+      <div class="prog-bar"><div class="prog-fill" id="progFill"></div></div>
+      <div class="prog-text" id="progText">Loading...</div>
+    </div>
+    <div class="stage-pills" id="stagePills"></div>
+    <div class="team-strip" id="teamStatus" aria-label="Team status" hidden></div>
+  </section>
+  <div class="warning" id="duplicateWarning" role="status" hidden>Open in another tab or device - avoid double labeling.</div>
+
+  <!-- Stage Rubric -->
+  <section class="criteria-banner steady" id="criteriaBanner">
+    <div>
+      <span class="tag" id="regimeTag">Steady</span>
+      <span id="criteriaText">Focus on smooth gait, posture stability, and soft footfalls. Ignore heading direction.</span>
+    </div>
+    <div class="pair-meta">
+      <span class="prog-text" id="pairIdLabel"></span>
+      <span class="time-pill" id="playbackTime" role="timer" aria-label="Clip playback time">0.0s / 3.2s</span>
+    </div>
+  </section>
+
+  <!-- Side-by-Side Videos -->
+  <main class="arena" id="arena">
+    <div class="card" id="cardLeft" title="Click or press A / Left Arrow to pick Left">
+      <div class="card-head">
+        <span>Left (A)</span>
+        <span class="key-hint">A / ←</span>
+      </div>
+      <div class="video-box" id="boxLeft">
+        <video id="vidLeft" muted playsinline preload="auto"></video>
+        <div class="playback-track" aria-hidden="true"><div class="playback-fill" id="playbackLeft"></div></div>
+      </div>
+    </div>
+
+    <div class="card" id="cardRight" title="Click or press D / Right Arrow to pick Right">
+      <div class="card-head">
+        <span>Right (B)</span>
+        <span class="key-hint">D / →</span>
+      </div>
+      <div class="video-box" id="boxRight">
+        <video id="vidRight" muted playsinline preload="auto"></video>
+        <div class="playback-track" aria-hidden="true"><div class="playback-fill" id="playbackRight"></div></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Completion Box -->
+  <section class="done-box" id="doneBox">
+    <h2>Queue Complete</h2>
+    <p id="doneSub">All pairs in this view are labeled.</p>
+    <button class="ctrl-btn" id="doneBackAllBtn">Show All Stages</button>
+  </section>
+
+  <!-- 5-Key Action Bar -->
+  <section class="actions">
+    <button class="act left" id="btnLeft"><span class="kbd">A / ←</span> Left Better</button>
+    <button class="act tie" id="btnTie"><span class="kbd">S / ↓</span> Tie</button>
+    <button class="act right" id="btnRight"><span class="kbd">D / →</span> Right Better</button>
+    <button class="act bad" id="btnBad"><span class="kbd">Z</span> Both Bad</button>
+    <button class="act skip" id="btnSkip"><span class="kbd">W</span> Skip</button>
+    <button class="act" id="btnReplay"><span class="kbd">Space</span> Replay</button>
+    <button class="act" id="btnUndo" disabled><span class="kbd">Bksp</span> Undo</button>
+  </section>
+
+  <div class="footer-hint">
+    <span>Hotkeys: A / D pick winner · S tie · Z both broken · W unclear · Space sync replay · X speed · Backspace undo</span>
+    <span class="toast" id="toast"></span>
+  </div>
+</div>
+
+<!-- Guide Modal -->
+<div class="modal-backdrop" id="guideModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>Annotation Guide</h3>
+      <button class="ctrl-btn" data-close="guideModal">Close</button>
+    </div>
+    <div class="modal-body">
+      <p>Pick the clip with better whole-body motion quality. Ignore travel direction or camera heading.</p>
+      <ul>
+        <li><strong>Steady:</strong> Prefer coordinated limbs, stable torso, rhythmic gait, and clean foot placement.</li>
+        <li><strong>Transitional:</strong> Prefer fast, clean recovery, turns, or speed changes without freezing or wild wobbling.</li>
+        <li><strong>Tie [S]:</strong> Only use when both clips look truly equal in stability and smoothness.</li>
+        <li><strong>Both Bad [Z]:</strong> Use when both clips collapse, flip, vibrate severely, or lose balance.</li>
+        <li><strong>Skip [W]:</strong> Use only if a clip is clipped, dark, or hard to judge.</li>
+      </ul>
+      <p>Keep annotations reliable: avoid rushing under 1.2s per pair unless one clip clearly fails.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Audit Modal -->
+<div class="modal-backdrop" id="auditModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>QC Audit &amp; Inter-Annotator Agreement</h3>
+      <div style="display:flex; gap:8px;">
+        <button class="ctrl-btn" id="exportBtn">Export Merged JSONL</button>
+        <button class="ctrl-btn" data-close="auditModal">Close</button>
+      </div>
+    </div>
+    <div class="modal-body" id="auditBody">Loading...</div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="linksModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="linksTitle">
+    <div class="modal-head">
+      <h3 id="linksTitle">Share Magic Links</h3>
+      <button class="ctrl-btn" data-close="linksModal">Close</button>
+    </div>
+    <div class="modal-body" id="linksBody"></div>
+    <div class="toast" id="copyStatus" role="status"></div>
+  </div>
+</div>
+
+<!-- Hidden video preloaders -->
+<div id="preloadPool" style="display:none;" aria-hidden="true"></div>
+
+<script>
+(() => {
+  const state = {
+    morphology: "quadruped",
+    annotator: "ann_01",
+    role: null,
+    annotators: [],
+    isAdmin: false,
+    stage: "all",
+    speed: 1.0,
+    currentItem: null,
+    shownAt: performance.now(),
+    busy: false,
+  };
+
+  const $ = (id) => document.getElementById(id);
+  let vidLeft = $("vidLeft");
+  let vidRight = $("vidRight");
+  const playbackFills = [$("playbackLeft"), $("playbackRight")];
+  const playbackTime = $("playbackTime");
+  const LOOP_PAUSE_MS = 350;
+  const END_GRACE_MS = 250;
+  let loopGeneration = 0;
+  let playbackEvents = null;
+  let loopTimer = null;
+  let progressFrame = null;
+  const toastEl = $("toast");
+  let toastTimer = null;
+  let teamRequest = 0;
+  let sessionVersion = 0;
+  let clientId = sessionStorage.getItem("plusd_client_id");
+
+  function newClientId() {
+    return Array.from(crypto.getRandomValues(new Uint32Array(4)), (n) => n.toString(16).padStart(8, "0")).join("");
+  }
+
+  async function initClientId() {
+    if (!clientId) {
+      clientId = newClientId();
+      sessionStorage.setItem("plusd_client_id", clientId);
+    }
+    if (typeof BroadcastChannel === "undefined") return;
+    // A duplicated tab can inherit sessionStorage. Resolve that collision before the first request.
+    const channel = new BroadcastChannel("plusd_clients");
+    const probe = newClientId();
+    channel.onmessage = ({ data }) => {
+      if (data?.clientId !== clientId) return;
+      if (data.type === "probe" && data.probe !== probe) {
+        channel.postMessage({ type: "in-use", clientId, probe: data.probe });
+      } else if (data.type === "in-use" && data.probe === probe) {
+        clientId = newClientId();
+        sessionStorage.setItem("plusd_client_id", clientId);
+      }
+    };
+    channel.postMessage({ type: "probe", clientId, probe });
+    await new Promise((resolve) => setTimeout(resolve, 120));
+  }
+
+  async function request(path, body, handleUnauthorized = true) {
+    const version = sessionVersion;
+    const headers = { "X-Client-Id": clientId };
+    const token = localStorage.getItem("plusd_token");
+    if (token) headers["X-Auth-Token"] = token;
+    const options = { headers, credentials: "same-origin" };
+    if (body !== undefined) {
+      headers["Content-Type"] = "application/json";
+      options.method = "POST";
+      options.body = JSON.stringify(body);
+    }
+    const res = await fetch(path, options);
+    const data = await res.json();
+    if (version !== sessionVersion) throw new Error("Session changed");
+    if (!res.ok) {
+      if (res.status === 401 && handleUnauthorized) showLogin("Enter your access code to continue.");
+      const err = new Error(data.error || "Request failed");
+      err.status = res.status;
+      throw err;
+    }
+    return data;
+  }
+
+  async function login(token) {
+    await request("/api/login", { token }, false);
+    localStorage.setItem("plusd_token", token);
+  }
+
+  function showLogin(message = "") {
+    sessionVersion++;
+    cancelPlayback();
+    state.role = null;
+    state.isAdmin = false;
+    state.currentItem = null;
+    state.busy = false;
+    $("app").hidden = true;
+    $("loginScreen").hidden = false;
+    $("loginError").textContent = message;
+    $("teamStatus").hidden = true;
+    $("duplicateWarning").hidden = true;
+    closeModals();
+    $("linksBody").replaceChildren();
+    $("auditBody").replaceChildren();
+    clearVideo(vidLeft);
+    clearVideo(vidRight);
+    preloadUrls([]);
+    $("accessCode").focus();
+  }
+
+  async function openSession() {
+    let identity;
+    try {
+      identity = await request("/api/whoami", undefined, false);
+      const token = localStorage.getItem("plusd_token");
+      if (token && !document.cookie.split(";").some((part) => part.trim() === "plusd_token=" + token)) {
+        // Media elements authenticate with the cookie, so restore it when only localStorage survived.
+        try {
+          await login(token);
+        } catch (err) {
+          // A successful whoami with a rejected token is possible in explicit --no-auth mode.
+          if (err.status !== 401) throw err;
+          localStorage.removeItem("plusd_token");
+        }
+      }
+    } catch (err) {
+      showLogin(err.message);
+      return;
+    }
+
+    Object.assign(state, { role: identity.role, isAdmin: identity.is_admin, annotators: identity.annotators });
+    const savedAnnotator = localStorage.getItem("plusd_ann");
+    state.annotator = identity.annotator || (state.annotators.includes(savedAnnotator) ? savedAnnotator : state.annotators[0]);
+    $("annSelect").value = state.annotator;
+    $("annBadge").textContent = state.annotator;
+    $("annBadge").hidden = state.isAdmin;
+    ["annSelect", "auditBtn", "linksBtn"].forEach((id) => { $(id).hidden = !state.isAdmin; });
+    $("accessCode").value = "";
+    $("loginScreen").hidden = true;
+    $("app").hidden = false;
+    heartbeat();
+    await fetchNext();
+    fetchTeamStatus();
+  }
+
+  async function boot() {
+    await initClientId();
+    const query = new URLSearchParams(window.location.search);
+    let loginError = "";
+    if (query.has("token")) {
+      try {
+        await login(query.get("token"));
+      } catch (err) {
+        loginError = err.message;
+      } finally {
+        window.history.replaceState({}, "", window.location.pathname);
+      }
+    }
+    await openSession();
+    if (!state.role && loginError) $("loginError").textContent = loginError;
+  }
+
+  async function heartbeat() {
+    if (!state.role) return;
+    try {
+      await request("/api/heartbeat", { morphology: state.morphology });
+    } catch (err) {
+      if (state.role) showToast("Heartbeat failed: " + err.message);
+    }
+  }
+
+  async function fetchTeamStatus() {
+    if (!state.role) return;
+    const number = ++teamRequest;
+    const morph = state.morphology;
+    try {
+      const data = await request("/api/team_status?morphology=" + encodeURIComponent(morph));
+      if (!state.role || state.morphology !== morph || number !== teamRequest) return;
+      const strip = $("teamStatus");
+      const pills = state.annotators.map((ann) => {
+        const stats = data.per_annotator[ann];
+        const pill = document.createElement("span");
+        pill.className = "stage-pill";
+        const dot = document.createElement("span");
+        dot.className = stats.online ? "team-dot online" : "team-dot";
+        dot.textContent = stats.online ? "●" : "○";
+        dot.setAttribute("aria-label", stats.online ? "Online" : "Offline");
+        pill.append(dot, ` ${ann} ${stats.done}/${stats.total}`);
+        return pill;
+      });
+      const shared = document.createElement("span");
+      shared.className = "shared-count";
+      shared.textContent = `3-Way Shared: ${data.shared_all_3_done}`;
+      strip.replaceChildren(...pills, shared);
+      strip.hidden = false;
+      $("duplicateWarning").hidden = state.isAdmin || !data.per_annotator[state.role].duplicate_tab;
+    } catch (err) {
+      if (state.role && number === teamRequest) showToast("Team status unavailable: " + err.message);
+    }
+  }
+
+  function showToast(msg) {
+    toastEl.textContent = msg || "";
+    clearTimeout(toastTimer);
+    if (msg) toastTimer = setTimeout(() => { toastEl.textContent = ""; }, 2600);
+  }
+
+  function setSpeed(spd) {
+    state.speed = spd;
+    $("speedBtn").textContent = spd.toFixed(1) + "x";
+    if (state.currentItem) {
+      const time = loopTimer === null ? Math.min(vidLeft.currentTime, vidRight.currentTime) : 0;
+      startPlayback(time);
+    }
+    showToast("Speed: " + spd.toFixed(1) + "x");
+  }
+
+  function paintProgress(time, duration, holding = false) {
+    const fraction = duration > 0 ? Math.min(1, time / duration) : 0;
+    for (const fill of playbackFills) fill.style.transform = `scaleX(${fraction})`;
+    const label = holding ? "Pause" : `${time.toFixed(1)}s / ${duration.toFixed(1)}s`;
+    if (playbackTime.textContent !== label) playbackTime.textContent = label;
+  }
+
+  function cancelPlayback() {
+    loopGeneration++;
+    playbackEvents?.abort();
+    playbackEvents = null;
+    clearTimeout(loopTimer);
+    loopTimer = null;
+    cancelAnimationFrame(progressFrame);
+    vidLeft.pause();
+    vidRight.pause();
+  }
+
+  function startPlayback(time) {
+    cancelPlayback();
+    if (!state.currentItem) return;
+    const generation = loopGeneration;
+    const videos = [vidLeft, vidRight];
+    playbackEvents = new AbortController();
+    const options = { signal: playbackEvents.signal };
+    let started = false;
+    let holding = false;
+
+    function updateProgress() {
+      if (generation !== loopGeneration || holding) return;
+      paintProgress(Math.min(vidLeft.currentTime, vidRight.currentTime), vidLeft.duration);
+      progressFrame = requestAnimationFrame(updateProgress);
+    }
+
+    function holdLastFrame() {
+      if (generation !== loopGeneration || holding) return;
+      holding = true;
+      clearTimeout(loopTimer);
+      cancelAnimationFrame(progressFrame);
+      for (const video of videos) {
+        video.pause();
+        if (!video.ended && Number.isFinite(video.duration)) video.currentTime = video.duration;
+      }
+      paintProgress(vidLeft.duration, vidLeft.duration, true);
+      loopTimer = setTimeout(() => {
+        if (generation === loopGeneration) replaySync();
+      }, LOOP_PAUSE_MS);
+    }
+
+    function onEnded() {
+      if (generation !== loopGeneration || holding || !videos.some(v => v.ended)) return;
+      if (videos.every(v => v.ended)) holdLastFrame();
+      else if (loopTimer === null) loopTimer = setTimeout(holdLastFrame, END_GRACE_MS);
+    }
+
+    function playWhenReady() {
+      if (generation !== loopGeneration || started ||
+          videos.some(v => v.seeking || v.readyState < HTMLMediaElement.HAVE_FUTURE_DATA)) return;
+      started = true;
+      Promise.all(videos.map(v => v.play())).catch(() => {
+        if (generation !== loopGeneration) return;
+        cancelPlayback();
+        showToast("Playback interrupted. Press Space to replay.");
+      });
+      updateProgress();
+    }
+
+    for (const video of videos) {
+      video.addEventListener("ended", onEnded, options);
+      video.addEventListener("canplay", playWhenReady, options);
+      video.addEventListener("seeked", playWhenReady, options);
+      video.playbackRate = state.speed;
+      if (video.currentTime !== time) video.currentTime = time;
+    }
+    paintProgress(time, Number.isFinite(vidLeft.duration) ? vidLeft.duration : 3.2);
+    playWhenReady();
+  }
+
+  function replaySync() {
+    startPlayback(0);
+  }
+
+  function clearVideo(video) {
+    if (!video.hasAttribute("src")) return;
+    video.removeAttribute("src");
+    video.load();
+  }
+
+  function loadVideo(video, url) {
+    if (video.getAttribute("src") === url) return video;
+    const preloaded = Array.from($("preloadPool").children).find((v) => v.getAttribute("src") === url);
+    clearVideo(video);
+    if (preloaded) {
+      preloaded.id = video.id;
+      preloaded.loop = false;
+      preloaded.playsInline = true;
+      video.replaceWith(preloaded);
+      return preloaded;
+    }
+    video.src = url;
+    video.load();
+    return video;
+  }
+
+  function preloadUrls(urls) {
+    const pool = $("preloadPool");
+    const wanted = new Set((urls || []).slice(0, 6));
+    for (const video of Array.from(pool.children)) {
+      if (!wanted.delete(video.getAttribute("src"))) {
+        clearVideo(video);
+        video.remove();
+      }
+    }
+    wanted.forEach((url) => {
+      const video = document.createElement("video");
+      video.preload = "auto";
+      video.muted = true;
+      video.src = url;
+      pool.appendChild(video);
+    });
+  }
+
+  function updateButtonsEnabled(enabled) {
+    ["btnLeft", "btnTie", "btnRight", "btnBad", "btnSkip"].forEach((id) => {
+      $(id).disabled = !enabled;
+    });
+  }
+
+  function renderState(data) {
+    const pct = data.total > 0 ? Math.min(100, Math.round((data.done / data.total) * 100)) : 100;
+    $("progFill").style.width = pct + "%";
+    $("progText").innerHTML = `View: <strong>${data.done} / ${data.total}</strong> · Total: <strong>${data.overall_done} / ${data.overall_total}</strong>`;
+
+    const st = data.stage_stats || {};
+    $("stagePills").innerHTML = ["steady", "transitional"]
+      .filter((k) => st[k])
+      .map((k) => `<span class="stage-pill">${k[0].toUpperCase() + k.slice(1)}: ${st[k].done}/${st[k].total}</span>`)
+      .join("");
+
+    $("btnUndo").disabled = !data.can_undo;
+
+    if (data.finished || !data.item) {
+      cancelPlayback();
+      state.currentItem = null;
+      clearVideo(vidLeft);
+      clearVideo(vidRight);
+      preloadUrls([]);
+      $("arena").style.display = "none";
+      $("doneBox").style.display = "block";
+      $("criteriaBanner").style.display = "none";
+      $("doneSub").textContent = `Completed ${data.done}/${data.total} pairs in "${state.stage}" (${state.morphology}, ${state.annotator}).`;
+      updateButtonsEnabled(false);
+      return;
+    }
+
+    const item = data.item;
+    state.currentItem = item;
+    $("arena").style.display = "grid";
+    $("doneBox").style.display = "none";
+    $("criteriaBanner").style.display = "flex";
+    updateButtonsEnabled(true);
+
+    const banner = $("criteriaBanner");
+    banner.className = "criteria-banner";
+    if (item.regime_k === "transitional") {
+      banner.classList.add("transitional");
+      $("regimeTag").textContent = "Transitional";
+      $("criteriaText").textContent = "Judge recovery speed, turns, and agile transitions without freezing or wobbling.";
+    } else {
+      banner.classList.add("steady");
+      $("regimeTag").textContent = "Steady";
+      $("criteriaText").textContent = "Judge limb coordination, posture stability, and clean footfalls. Ignore heading.";
+    }
+    $("pairIdLabel").textContent = item.pair_id;
+
+    vidLeft = loadVideo(vidLeft, item.left_video_url);
+    vidRight = loadVideo(vidRight, item.right_video_url);
+    replaySync();
+    preloadUrls(data.prefetch_urls);
+    state.shownAt = performance.now();
+  }
+
+  async function fetchNext() {
+    const version = sessionVersion;
+    cancelPlayback();
+    state.busy = true;
+    state.currentItem = null;
+    updateButtonsEnabled(false);
+    $("btnUndo").disabled = true;
+    try {
+      const qs = new URLSearchParams({
+        morphology: state.morphology,
+        annotator: state.annotator,
+        stage: state.stage,
+      });
+      const data = await request(`/api/next?${qs}`);
+      if (state.role) renderState(data);
+    } catch (err) {
+      showToast("Failed to load queue: " + err);
+    } finally {
+      if (version === sessionVersion) state.busy = false;
+    }
+  }
+
+  async function submitChoice(choice) {
+    if (!state.role || state.busy || !state.currentItem) return;
+    const version = sessionVersion;
+    state.busy = true;
+    const elapsedSec = Math.max(0.05, (performance.now() - state.shownAt) / 1000.0);
+
+    if (choice === "left") flashCard("cardLeft");
+    if (choice === "right") flashCard("cardRight");
+
+    try {
+      const out = await request("/api/submit", {
+        morphology: state.morphology,
+        annotator: state.annotator,
+        stage: state.stage,
+        pair_id: state.currentItem.pair_id,
+        choice,
+        elapsed_sec: Number(elapsedSec.toFixed(3)),
+      });
+      if (state.role) {
+        showToast(`Saved: ${choice} (${elapsedSec.toFixed(1)}s)`);
+        renderState(out.next);
+        fetchTeamStatus();
+      }
+    } catch (err) {
+      showToast("Submit error: " + err);
+    } finally {
+      if (version === sessionVersion) state.busy = false;
+    }
+  }
+
+  async function undoLast() {
+    if (!state.role || state.busy || $("btnUndo").disabled) return;
+    const version = sessionVersion;
+    const previous = state.currentItem;
+    cancelPlayback();
+    state.currentItem = null;
+    state.busy = true;
+    try {
+      const out = await request("/api/undo", {
+        morphology: state.morphology,
+        annotator: state.annotator,
+        stage: state.stage,
+      });
+      if (state.role) {
+        showToast(out.removed ? "Last label undone" : "Nothing to undo");
+        renderState(out.next);
+        fetchTeamStatus();
+      }
+    } catch (err) {
+      if (version === sessionVersion) {
+        state.currentItem = previous;
+        replaySync();
+      }
+      showToast("Undo error: " + err);
+    } finally {
+      if (version === sessionVersion) state.busy = false;
+    }
+  }
+
+  function flashCard(id) {
+    const el = $(id);
+    el.classList.add("flash");
+    setTimeout(() => el.classList.remove("flash"), 160);
+  }
+
+  async function openAudit() {
+    if (!state.isAdmin) return;
+    $("auditModal").classList.add("open");
+    $("auditBody").textContent = "Loading audit metrics...";
+    try {
+      const d = await request(`/api/audit?morphology=${encodeURIComponent(state.morphology)}`);
+      if (!state.isAdmin) return;
+      const fk = d.fleiss_kappa === null ? "N/A" : Number(d.fleiss_kappa).toFixed(3);
+      const agr = d.exact_3_agree_rate === null ? "N/A" : (d.exact_3_agree_rate * 100).toFixed(1) + "%";
+      const rows = Object.entries(d.per_annotator || {}).map(([ann, s]) => {
+        const qc = s.qc_consistency === null ? "N/A" : (s.qc_consistency * 100).toFixed(1) + `% (${s.qc_pairs_checked})`;
+        const med = s.median_sec === null ? "N/A" : s.median_sec.toFixed(2) + "s";
+        const lc = s.label_counts || {};
+        return `<tr>
+          <td><strong>${ann}</strong></td>
+          <td>${s.done} / ${s.total}</td>
+          <td>${med}</td>
+          <td>${s.fast_clicks}</td>
+          <td>${qc}</td>
+          <td>A:${lc["1.0"] || 0} B:${lc["0.0"] || 0} Tie:${lc["0.5"] || 0} Bad:${lc.both_bad || 0} Skip:${lc.None || 0}</td>
+        </tr>`;
+      }).join("");
+
+      const pairRows = Object.entries(d.pairwise_cohen_kappa || {}).map(([k, v]) =>
+        `<li>${k}: <strong>${v === null ? "N/A" : Number(v).toFixed(3)}</strong></li>`
+      ).join("");
+
+      $("auditBody").innerHTML = `
+        <p><strong>Morphology:</strong> ${d.morphology} ·
+           <strong>Shared (all 3 rated):</strong> ${d.shared_rated_by_all_3} ·
+           <strong>3-Way Exact Agree:</strong> ${agr} ·
+           <strong>Fleiss κ:</strong> ${fk}</p>
+        <ul>${pairRows}</ul>
+        <table>
+          <thead><tr><th>Annotator</th><th>Progress</th><th>Median</th><th>&lt;1.2s</th><th>Self QC</th><th>Labels</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>`;
+    } catch (err) {
+      $("auditBody").textContent = "Failed to load audit: " + err;
+    }
+  }
+
+  async function exportMerged() {
+    if (!state.isAdmin) return;
+    try {
+      const out = await request("/api/export_merged", { morphology: state.morphology });
+      showToast(`Exported ${out.total_records} records to ${out.exported_path}`);
+    } catch (err) {
+      showToast("Export failed: " + err);
+    }
+  }
+
+  async function copyMagicLink(input) {
+    try {
+      if (navigator.clipboard) {
+        await navigator.clipboard.writeText(input.value);
+      } else {
+        input.select();
+        if (!document.execCommand("copy")) throw new Error("Clipboard unavailable");
+      }
+      $("copyStatus").textContent = "Link copied.";
+    } catch (_) {
+      input.select();
+      $("copyStatus").textContent = "Press Ctrl+C to copy the selected link.";
+    }
+  }
+
+  async function openLinks() {
+    if (!state.isAdmin) return;
+    $("linksModal").classList.add("open");
+    $("linksBody").textContent = "Loading links...";
+    $("copyStatus").textContent = "";
+    try {
+      const { tokens } = await request("/api/admin/tokens");
+      if (!state.isAdmin || !$("linksModal").classList.contains("open")) return;
+      const rows = [...state.annotators, "admin"].map((role) => {
+        const name = role === "admin" ? "Admin" : role;
+        const row = document.createElement("div");
+        row.className = "link-row";
+        const label = document.createElement("label");
+        label.textContent = name;
+        const input = document.createElement("input");
+        input.id = "magicLink-" + role;
+        label.htmlFor = input.id;
+        input.readOnly = true;
+        input.className = "text-input";
+        input.value = `${window.location.origin}/?token=${encodeURIComponent(tokens[role])}`;
+        const copy = document.createElement("button");
+        copy.className = "ctrl-btn";
+        copy.textContent = "Copy";
+        copy.setAttribute("aria-label", "Copy " + name + " magic link");
+        copy.addEventListener("click", () => copyMagicLink(input));
+        const line = document.createElement("div");
+        line.className = "link-copy";
+        line.append(input, copy);
+        const raw = document.createElement("code");
+        raw.className = "raw-token";
+        raw.textContent = tokens[role];
+        row.append(label, line, raw);
+        return row;
+      });
+      $("linksBody").replaceChildren(...rows);
+    } catch (err) {
+      if (state.isAdmin) $("linksBody").textContent = "Failed to load links: " + err.message;
+    }
+  }
+
+  function closeModals() {
+    document.querySelectorAll(".modal-backdrop").forEach((m) => m.classList.remove("open"));
+  }
+
+  // Event wiring
+  $("loginForm").addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const input = $("accessCode");
+    let token = input.value.trim();
+    try {
+      token = new URL(token).searchParams.get("token") || token;
+    } catch (_) {}
+    $("loginBtn").disabled = true;
+    $("loginError").textContent = "";
+    try {
+      await login(token);
+      await openSession();
+    } catch (err) {
+      $("loginError").textContent = err.message;
+      input.focus();
+      input.select();
+    } finally {
+      $("loginBtn").disabled = false;
+    }
+  });
+
+  $("signOutBtn").addEventListener("click", async () => {
+    sessionVersion++;
+    cancelPlayback();
+    state.currentItem = null;
+    state.busy = true;
+    const button = $("signOutBtn");
+    button.disabled = true;
+    try {
+      await request("/api/logout", {}, false);
+    } catch (_) {
+      document.cookie = "plusd_token=; Path=/; Max-Age=0; SameSite=Lax";
+    } finally {
+      localStorage.removeItem("plusd_token");
+      showLogin();
+      button.disabled = false;
+    }
+  });
+
+  window.addEventListener("storage", (event) => {
+    if (event.key === "plusd_token") window.location.reload();
+  });
+
+  $("annSelect").addEventListener("change", (e) => {
+    if (!state.isAdmin || state.busy) {
+      e.target.value = state.annotator;
+      return;
+    }
+    state.annotator = e.target.value;
+    localStorage.setItem("plusd_ann", state.annotator);
+    fetchNext();
+  });
+
+  $("morphTabs").addEventListener("click", async (e) => {
+    const btn = e.target.closest("button[data-morph]");
+    if (!btn || state.busy || btn.dataset.morph === state.morphology) return;
+    state.morphology = btn.dataset.morph;
+    $("teamStatus").hidden = true;
+    $("morphTabs").querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
+    await fetchNext();
+    fetchTeamStatus();
+  });
+
+  $("stageTabs").addEventListener("click", (e) => {
+    const btn = e.target.closest("button[data-stage]");
+    if (!btn || state.busy) return;
+    state.stage = btn.dataset.stage;
+    $("stageTabs").querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
+    fetchNext();
+  });
+
+  $("doneBackAllBtn").addEventListener("click", () => {
+    if (state.busy) return;
+    state.stage = "all";
+    $("stageTabs").querySelectorAll("button").forEach((b) => b.classList.toggle("active", b.dataset.stage === "all"));
+    fetchNext();
+  });
+
+  $("speedBtn").addEventListener("click", () => setSpeed(state.speed === 1.0 ? 0.5 : 1.0));
+  $("guideBtn").addEventListener("click", () => $("guideModal").classList.add("open"));
+  $("auditBtn").addEventListener("click", openAudit);
+  $("linksBtn").addEventListener("click", openLinks);
+  $("exportBtn").addEventListener("click", exportMerged);
+
+  document.querySelectorAll("[data-close]").forEach((btn) => {
+    btn.addEventListener("click", () => $(btn.dataset.close).classList.remove("open"));
+  });
+  document.querySelectorAll(".modal-backdrop").forEach((m) => {
+    m.addEventListener("click", (e) => { if (e.target === m) closeModals(); });
+  });
+
+  $("cardLeft").addEventListener("click", () => submitChoice("left"));
+  $("cardRight").addEventListener("click", () => submitChoice("right"));
+  $("btnLeft").addEventListener("click", () => submitChoice("left"));
+  $("btnRight").addEventListener("click", () => submitChoice("right"));
+  $("btnTie").addEventListener("click", () => submitChoice("tie"));
+  $("btnBad").addEventListener("click", () => submitChoice("both_bad"));
+  $("btnSkip").addEventListener("click", () => submitChoice("skip"));
+  $("btnReplay").addEventListener("click", replaySync);
+  $("btnUndo").addEventListener("click", undoLast);
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { closeModals(); return; }
+    if (!state.role || document.querySelector(".modal-backdrop.open")) return;
+    if (e.target && ["INPUT", "SELECT", "TEXTAREA"].includes(e.target.tagName)) return;
+
+    const k = e.key.toLowerCase();
+    if (k === "a" || e.key === "ArrowLeft") { e.preventDefault(); submitChoice("left"); }
+    else if (k === "d" || e.key === "ArrowRight") { e.preventDefault(); submitChoice("right"); }
+    else if (k === "s" || e.key === "ArrowDown") { e.preventDefault(); submitChoice("tie"); }
+    else if (k === "z") { e.preventDefault(); submitChoice("both_bad"); }
+    else if (k === "w") { e.preventDefault(); submitChoice("skip"); }
+    else if (e.key === "Backspace") { e.preventDefault(); undoLast(); }
+    else if (e.code === "Space") { e.preventDefault(); replaySync(); }
+    else if (k === "x" && !e.repeat) { e.preventDefault(); setSpeed(state.speed === 1.0 ? 0.5 : 1.0); }
+  });
+
+  setInterval(fetchTeamStatus, 15000);
+  setInterval(heartbeat, 20000);
+  boot().catch((err) => showLogin(err.message));
+})();
+</script>
+</body>
+</html>

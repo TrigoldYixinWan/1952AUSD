@@ -1,0 +1,114 @@
+{
+  "steady": [
+    {
+      "clip_id": "unitree_go2_reference_steady_clean_00",
+      "embodiment": "unitree_go2",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman"
+    },
+    {
+      "clip_id": "unitree_go2_reference_steady_clean_01",
+      "embodiment": "unitree_go2",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman"
+    },
+    {
+      "clip_id": "unitree_go2_reference_steady_clean_02",
+      "embodiment": "unitree_go2",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman_circle"
+    },
+    {
+      "clip_id": "unitree_go2_reference_steady_clean_03",
+      "embodiment": "unitree_go2",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman"
+    },
+    {
+      "clip_id": "google_barkour_vb_reference_steady_clean_00",
+      "embodiment": "google_barkour_vb",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman"
+    },
+    {
+      "clip_id": "google_barkour_vb_reference_steady_clean_01",
+      "embodiment": "google_barkour_vb",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman"
+    },
+    {
+      "clip_id": "google_barkour_vb_reference_steady_clean_02",
+      "embodiment": "google_barkour_vb",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman_circle"
+    },
+    {
+      "clip_id": "google_barkour_vb_reference_steady_clean_03",
+      "embodiment": "google_barkour_vb",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman"
+    },
+    {
+      "clip_id": "unitree_go1_reference_steady_clean_00",
+      "embodiment": "unitree_go1",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman"
+    },
+    {
+      "clip_id": "unitree_go1_reference_steady_clean_01",
+      "embodiment": "unitree_go1",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman"
+    },
+    {
+      "clip_id": "unitree_go1_reference_steady_clean_02",
+      "embodiment": "unitree_go1",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman_circle"
+    },
+    {
+      "clip_id": "unitree_go1_reference_steady_clean_03",
+      "embodiment": "unitree_go1",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman"
+    }
+  ],
+  "transitional": [
+    {
+      "clip_id": "unitree_go2_reference_transitional_clean_00",
+      "embodiment": "unitree_go2",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman_start"
+    },
+    {
+      "clip_id": "unitree_go2_reference_transitional_clean_01",
+      "embodiment": "unitree_go2",
+      "source_take": "a2perf/turn",
+      "movement_code": "turn_stop"
+    },
+    {
+      "clip_id": "google_barkour_vb_reference_transitional_clean_00",
+      "embodiment": "google_barkour_vb",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman_start"
+    },
+    {
+      "clip_id": "google_barkour_vb_reference_transitional_clean_01",
+      "embodiment": "google_barkour_vb",
+      "source_take": "a2perf/turn",
+      "movement_code": "turn_stop"
+    },
+    {
+      "clip_id": "unitree_go1_reference_transitional_clean_00",
+      "embodiment": "unitree_go1",
+      "source_take": "a2perf/runningman",
+      "movement_code": "runningman_start"
+    },
+    {
+      "clip_id": "unitree_go1_reference_transitional_clean_01",
+      "embodiment": "unitree_go1",
+      "source_take": "a2perf/turn",
+      "movement_code": "turn_stop"
+    }
+  ]
+}

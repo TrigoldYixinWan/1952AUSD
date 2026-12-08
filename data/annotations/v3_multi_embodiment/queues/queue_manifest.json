@@ -1,0 +1,43 @@
+{
+  "version": "3.0",
+  "annotators": [
+    "ann_01",
+    "ann_02",
+    "ann_03"
+  ],
+  "morphologies": {
+    "quadruped": {
+      "warmup_unique": 0,
+      "train_unique": 750,
+      "within_embodiment": 600,
+      "cross_embodiment": 150,
+      "calib_unique": 75,
+      "test_unique": 150,
+      "qc_per_annotator": 25,
+      "total_per_annotator": {
+        "ann_01": 500,
+        "ann_02": 500,
+        "ann_03": 500
+      }
+    },
+    "humanoid": {
+      "warmup_unique": 0,
+      "train_unique": 750,
+      "within_embodiment": 600,
+      "cross_embodiment": 150,
+      "calib_unique": 75,
+      "test_unique": 150,
+      "qc_per_annotator": 25,
+      "total_per_annotator": {
+        "ann_01": 500,
+        "ann_02": 500,
+        "ann_03": 500
+      }
+    }
+  },
+  "clicks_per_annotator": 1000,
+  "clip_duration_sec": 3.2,
+  "video_fps": 20,
+  "vjepa_frames": 32,
+  "temporal_tokens": 16
+}

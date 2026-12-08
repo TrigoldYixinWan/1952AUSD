@@ -1,0 +1,72 @@
+{
+  "annotators": [
+    "ann_01",
+    "ann_02",
+    "ann_03"
+  ],
+  "morphologies": {
+    "quadruped": {
+      "warmup_unique": 20,
+      "calib_unique": 80,
+      "test_unique": 100,
+      "wave1_train_unique": 510,
+      "total_per_annotator": {
+        "ann_01": 395,
+        "ann_02": 395,
+        "ann_03": 395
+      },
+      "referenced_unique_clips": 701,
+      "breakdown_ann_01": {
+        "('warmup', 'steady', 'same_bg_auto')": 12,
+        "('warmup', 'transitional', 'same_bg_auto')": 8,
+        "('calib', 'steady', 'same_bg_auto')": 48,
+        "('train', 'steady', 'same_bg_auto')": 97,
+        "('test', 'steady', 'same_bg_auto')": 60,
+        "('train', 'steady', 'cross_embodiment_bridge')": 5,
+        "('test', 'steady', 'qc_flip_repeat')": 5,
+        "('train', 'steady', 'qc_flip_repeat')": 8,
+        "('calib', 'steady', 'qc_flip_repeat')": 2,
+        "('train', 'transitional', 'same_bg_auto')": 64,
+        "('test', 'transitional', 'same_bg_auto')": 40,
+        "('calib', 'transitional', 'same_bg_auto')": 32,
+        "('train', 'transitional', 'cross_embodiment_bridge')": 4,
+        "('calib', 'transitional', 'qc_flip_repeat')": 4,
+        "('test', 'transitional', 'qc_flip_repeat')": 2,
+        "('train', 'transitional', 'qc_flip_repeat')": 4
+      }
+    },
+    "humanoid": {
+      "warmup_unique": 20,
+      "calib_unique": 80,
+      "test_unique": 100,
+      "wave1_train_unique": 510,
+      "total_per_annotator": {
+        "ann_01": 395,
+        "ann_02": 395,
+        "ann_03": 395
+      },
+      "referenced_unique_clips": 519,
+      "breakdown_ann_01": {
+        "('warmup', 'steady', 'same_bg_auto')": 12,
+        "('warmup', 'transitional', 'same_bg_auto')": 8,
+        "('train', 'steady', 'same_bg_auto')": 102,
+        "('calib', 'steady', 'same_bg_auto')": 48,
+        "('test', 'steady', 'same_bg_auto')": 60,
+        "('train', 'steady', 'qc_flip_repeat')": 8,
+        "('calib', 'steady', 'qc_flip_repeat')": 3,
+        "('test', 'steady', 'qc_flip_repeat')": 4,
+        "('calib', 'transitional', 'same_bg_auto')": 26,
+        "('train', 'transitional', 'same_bg_auto')": 52,
+        "('train', 'transitional', 'same_bg_tie_candidate')": 9,
+        "('test', 'transitional', 'same_bg_auto')": 33,
+        "('calib', 'transitional', 'same_bg_boundary')": 3,
+        "('test', 'transitional', 'same_bg_boundary')": 5,
+        "('train', 'transitional', 'same_bg_boundary')": 7,
+        "('calib', 'transitional', 'same_bg_tie_candidate')": 3,
+        "('test', 'transitional', 'qc_flip_repeat')": 2,
+        "('train', 'transitional', 'qc_flip_repeat')": 8,
+        "('test', 'transitional', 'same_bg_tie_candidate')": 2
+      }
+    }
+  }
+}

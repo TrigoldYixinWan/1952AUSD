@@ -1,0 +1,4726 @@
+{
+  "smoke_test": false,
+  "token_grid": [
+    16,
+    16,
+    16,
+    1024
+  ],
+  "ood_mode": "decoded_video",
+  "train_pairs": 750,
+  "loeo": {
+    "unitree_go2": {
+      "train_pairs": 450,
+      "members": [
+        {
+          "seed": 20261306,
+          "inbag_takes": [
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_01",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_02",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_04",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_05",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_06",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_00",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_01",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_02",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_04",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_05",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_06",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_00",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_01",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_02",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_03",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_04",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_05",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_06",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_00",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_01",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_03",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_04",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_05",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_06",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_07",
+            "a2perf/dog_backwards_trot",
+            "a2perf/dog_trot",
+            "a2perf/hopturn",
+            "a2perf/sidesteps",
+            "kine2go_perturbed/ai4_dog_canter/traj_0002",
+            "kine2go_perturbed/ai4_dog_canter/traj_0008",
+            "kine2go_perturbed/ai4_dog_canter/traj_0010",
+            "kine2go_perturbed/ai4_dog_canter/traj_0011",
+            "kine2go_perturbed/ai4_dog_canter/traj_0017",
+            "kine2go_perturbed/ai4_dog_canter/traj_0019",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0004",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0007",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+          ],
+          "oob_takes": [
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_00",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_03",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_03",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_07",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_02",
+            "kine2go_perturbed/ai4_dog_canter/traj_0014",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0000",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0003"
+          ],
+          "inbag_pairs": 381,
+          "oob_pairs": 1,
+          "train_corruptions": 36,
+          "best_oob_loss": 0.2561990022659302,
+          "epochs": [
+            {
+              "epoch": 1,
+              "loss": 1.9889349788427353,
+              "oob_loss": 0.7658496499061584
+            },
+            {
+              "epoch": 2,
+              "loss": 1.599405825138092,
+              "oob_loss": 0.4359947443008423
+            },
+            {
+              "epoch": 3,
+              "loss": 1.4400243957837422,
+              "oob_loss": 0.3915857672691345
+            },
+            {
+              "epoch": 4,
+              "loss": 1.32604085902373,
+              "oob_loss": 0.36527150869369507
+            },
+            {
+              "epoch": 5,
+              "loss": 1.2693332210183144,
+              "oob_loss": 0.338975191116333
+            },
+            {
+              "epoch": 6,
+              "loss": 1.1052008395393689,
+              "oob_loss": 0.3180842399597168
+            },
+            {
+              "epoch": 7,
+              "loss": 1.0100013241171837,
+              "oob_loss": 0.3011341094970703
+            },
+            {
+              "epoch": 8,
+              "loss": 0.981891838212808,
+              "oob_loss": 0.28802967071533203
+            },
+            {
+              "epoch": 9,
+              "loss": 0.9479393909374872,
+              "oob_loss": 0.2812154293060303
+            },
+            {
+              "epoch": 10,
+              "loss": 0.9276473025480906,
+              "oob_loss": 0.2769467830657959
+            },
+            {
+              "epoch": 11,
+              "loss": 0.8978877911965052,
+              "oob_loss": 0.2720273733139038
+            },
+            {
+              "epoch": 12,
+              "loss": 0.8609743143121401,
+              "oob_loss": 0.2683067321777344
+            },
+            {
+              "epoch": 13,
+              "loss": 0.9540376886725426,
+              "oob_loss": 0.26641929149627686
+            },
+            {
+              "epoch": 14,
+              "loss": 0.9051084866126379,
+              "oob_loss": 0.2657654285430908
+            },
+            {
+              "epoch": 15,
+              "loss": 0.8551169534524282,
+              "oob_loss": 0.2653481960296631
+            },
+            {
+              "epoch": 16,
+              "loss": 0.8622397283713022,
+              "oob_loss": 0.26151812076568604
+            },
+            {
+              "epoch": 17,
+              "loss": 0.850928969681263,
+              "oob_loss": 0.25924456119537354
+            },
+            {
+              "epoch": 18,
+              "loss": 0.8059490025043488,
+              "oob_loss": 0.25878310203552246
+            },
+            {
+              "epoch": 19,
+              "loss": 0.8451769202947617,
+              "oob_loss": 0.2588083744049072
+            },
+            {
+              "epoch": 20,
+              "loss": 0.8035745248198509,
+              "oob_loss": 0.2596011161804199
+            },
+            {
+              "epoch": 21,
+              "loss": 0.8422344028949738,
+              "oob_loss": 0.2634425163269043
+            },
+            {
+              "epoch": 22,
+              "loss": 0.8561854014794031,
+              "oob_loss": 0.26014959812164307
+            },
+            {
+              "epoch": 23,
+              "loss": 0.8206197818120321,
+              "oob_loss": 0.25978100299835205
+            },
+            {
+              "epoch": 24,
+              "loss": 0.7752127374211947,
+              "oob_loss": 0.2586280107498169
+            },
+            {
+              "epoch": 25,
+              "loss": 0.8548849622408549,
+              "oob_loss": 0.2561990022659302
+            }
+          ]
+        },
+        {
+          "seed": 20261307,
+          "inbag_takes": [
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_00",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_01",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_02",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_03",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_05",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_06",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_00",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_01",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_02",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_03",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_04",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_05",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_06",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_07",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_00",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_01",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_02",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_05",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_06",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_00",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_01",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_03",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_04",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_05",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_07",
+            "a2perf/dog_backwards_trot",
+            "a2perf/dog_trot",
+            "a2perf/hopturn",
+            "a2perf/sidesteps",
+            "kine2go_perturbed/ai4_dog_canter/traj_0008",
+            "kine2go_perturbed/ai4_dog_canter/traj_0011",
+            "kine2go_perturbed/ai4_dog_canter/traj_0014",
+            "kine2go_perturbed/ai4_dog_canter/traj_0017",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0000",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0003",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0004",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0007",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+          ],
+          "oob_takes": [
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_04",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_03",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_04",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_02",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_06",
+            "kine2go_perturbed/ai4_dog_canter/traj_0002",
+            "kine2go_perturbed/ai4_dog_canter/traj_0010",
+            "kine2go_perturbed/ai4_dog_canter/traj_0019",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019"
+          ],
+          "inbag_pairs": 362,
+          "oob_pairs": 6,
+          "train_corruptions": 36,
+          "best_oob_loss": 0.2473193258047104,
+          "epochs": [
+            {
+              "epoch": 1,
+              "loss": 1.8573697805404663,
+              "oob_loss": 0.4856185019016266
+            },
+            {
+              "epoch": 2,
+              "loss": 1.7158501044563625,
+              "oob_loss": 0.3630014955997467
+            },
+            {
+              "epoch": 3,
+              "loss": 1.4229591074197188,
+              "oob_loss": 0.3736621141433716
+            },
+            {
+              "epoch": 4,
+              "loss": 1.1234325351922407,
+              "oob_loss": 0.3595966100692749
+            },
+            {
+              "epoch": 5,
+              "loss": 1.2279129339301067,
+              "oob_loss": 0.26542800664901733
+            },
+            {
+              "epoch": 6,
+              "loss": 1.1482853656229766,
+              "oob_loss": 0.4221971035003662
+            },
+            {
+              "epoch": 7,
+              "loss": 1.0235372496687847,
+              "oob_loss": 0.2473193258047104
+            },
+            {
+              "epoch": 8,
+              "loss": 0.9778421780337458,
+              "oob_loss": 0.353600412607193
+            },
+            {
+              "epoch": 9,
+              "loss": 0.909478353417438,
+              "oob_loss": 0.34986844658851624
+            },
+            {
+              "epoch": 10,
+              "loss": 0.8717688995858898,
+              "oob_loss": 0.3299916684627533
+            },
+            {
+              "epoch": 11,
+              "loss": 0.8167209029197693,
+              "oob_loss": 0.3314169645309448
+            },
+            {
+              "epoch": 12,
+              "loss": 0.8658132034799327,
+              "oob_loss": 0.3222309648990631
+            },
+            {
+              "epoch": 13,
+              "loss": 0.8643802844959757,
+              "oob_loss": 0.3307341933250427
+            }
+          ]
+        }
+      ],
+      "test": {
+        "pairs": 44,
+        "both_bad_excluded": 1,
+        "overall_three_class": {
+          "correct": 30,
+          "count": 43,
+          "accuracy": 0.6976744186046512
+        },
+        "binary": {
+          "correct": 30,
+          "count": 34,
+          "accuracy": 0.8823529411764706
+        },
+        "unanimous_binary": {
+          "correct": 20,
+          "count": 22,
+          "accuracy": 0.9090909090909091
+        },
+        "cross_embodiment": {
+          "correct": 0,
+          "count": 0,
+          "accuracy": null
+        },
+        "per_regime": {
+          "steady": {
+            "correct": 16,
+            "count": 17,
+            "accuracy": 0.9411764705882353
+          },
+          "transitional": {
+            "correct": 14,
+            "count": 17,
+            "accuracy": 0.8235294117647058
+          }
+        },
+        "per_robot": {
+          "unitree_go2": {
+            "correct": 30,
+            "count": 34,
+            "accuracy": 0.8823529411764706
+          },
+          "google_barkour_vb": {
+            "correct": 0,
+            "count": 0,
+            "accuracy": null
+          },
+          "unitree_go1": {
+            "correct": 0,
+            "count": 0,
+            "accuracy": null
+          }
+        },
+        "tie_count": 9,
+        "tie_probability_mae": 0.04381674203583541,
+        "tie_mean_probability": 0.5368011981424744,
+        "before": {
+          "nll": 0.4651909203977727,
+          "bins": [
+            {
+              "count": 1,
+              "predicted": 0.19701000042184488,
+              "observed": 0.0
+            },
+            {
+              "count": 3,
+              "predicted": 0.22262216617510758,
+              "observed": 0.0
+            },
+            {
+              "count": 5,
+              "predicted": 0.3639468292950469,
+              "observed": 0.0
+            },
+            {
+              "count": 7,
+              "predicted": 0.4824519346173612,
+              "observed": 0.6428571428571429
+            },
+            {
+              "count": 9,
+              "predicted": 0.5241512700862787,
+              "observed": 0.6666666666666666
+            },
+            {
+              "count": 4,
+              "predicted": 0.6666777470369649,
+              "observed": 0.75
+            },
+            {
+              "count": 8,
+              "predicted": 0.7580206317844691,
+              "observed": 1.0
+            },
+            {
+              "count": 6,
+              "predicted": 0.8146360713710435,
+              "observed": 1.0
+            }
+          ],
+          "ece": 0.19700914422498816,
+          "binary_nll": 0.40111943359158136,
+          "binary_reliability": {
+            "bins": [
+              {
+                "count": 1,
+                "predicted": 0.19701000042184488,
+                "observed": 0.0
+              },
+              {
+                "count": 3,
+                "predicted": 0.22262216617510758,
+                "observed": 0.0
+              },
+              {
+                "count": 5,
+                "predicted": 0.3639468292950469,
+                "observed": 0.0
+              },
+              {
+                "count": 4,
+                "predicted": 0.47718337246041315,
+                "observed": 0.75
+              },
+              {
+                "count": 5,
+                "predicted": 0.5395474661521853,
+                "observed": 0.8
+              },
+              {
+                "count": 2,
+                "predicted": 0.6617771786805233,
+                "observed": 1.0
+              },
+              {
+                "count": 8,
+                "predicted": 0.7580206317844691,
+                "observed": 1.0
+              },
+              {
+                "count": 6,
+                "predicted": 0.8146360713710435,
+                "observed": 1.0
+              }
+            ],
+            "ece": 0.25890011720461065
+          }
+        },
+        "after": {
+          "nll": 0.4651909203977727,
+          "bins": [
+            {
+              "count": 1,
+              "predicted": 0.19701000042184488,
+              "observed": 0.0
+            },
+            {
+              "count": 3,
+              "predicted": 0.22262216617510758,
+              "observed": 0.0
+            },
+            {
+              "count": 5,
+              "predicted": 0.3639468292950469,
+              "observed": 0.0
+            },
+            {
+              "count": 7,
+              "predicted": 0.4824519346173612,
+              "observed": 0.6428571428571429
+            },
+            {
+              "count": 9,
+              "predicted": 0.5241512700862787,
+              "observed": 0.6666666666666666
+            },
+            {
+              "count": 4,
+              "predicted": 0.6666777470369649,
+              "observed": 0.75
+            },
+            {
+              "count": 8,
+              "predicted": 0.7580206317844691,
+              "observed": 1.0
+            },
+            {
+              "count": 6,
+              "predicted": 0.8146360713710435,
+              "observed": 1.0
+            }
+          ],
+          "ece": 0.19700914422498816,
+          "binary_nll": 0.40111943359158136,
+          "binary_reliability": {
+            "bins": [
+              {
+                "count": 1,
+                "predicted": 0.19701000042184488,
+                "observed": 0.0
+              },
+              {
+                "count": 3,
+                "predicted": 0.22262216617510758,
+                "observed": 0.0
+              },
+              {
+                "count": 5,
+                "predicted": 0.3639468292950469,
+                "observed": 0.0
+              },
+              {
+                "count": 4,
+                "predicted": 0.47718337246041315,
+                "observed": 0.75
+              },
+              {
+                "count": 5,
+                "predicted": 0.5395474661521853,
+                "observed": 0.8
+              },
+              {
+                "count": 2,
+                "predicted": 0.6617771786805233,
+                "observed": 1.0
+              },
+              {
+                "count": 8,
+                "predicted": 0.7580206317844691,
+                "observed": 1.0
+              },
+              {
+                "count": 6,
+                "predicted": 0.8146360713710435,
+                "observed": 1.0
+              }
+            ],
+            "ece": 0.25890011720461065
+          }
+        }
+      },
+      "identity_probe": {
+        "chance": 0.3333333333333333,
+        "train_count": 216,
+        "test_count": 72,
+        "accuracy": 0.8333333333333334,
+        "feature": "normalized mean member h",
+        "method": "three-class ridge, alpha=1, train-only standardization"
+      }
+    },
+    "google_barkour_vb": {
+      "train_pairs": 450,
+      "members": [
+        {
+          "seed": 20261406,
+          "inbag_takes": [
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_00",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_01",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_02",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_03",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_05",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_06",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_00",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_01",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_02",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_03",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_04",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_05",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_06",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_07",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_00",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_01",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_02",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_03",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_04",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_05",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_06",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_00",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_02",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_03",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_05",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_06",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_07",
+            "a2perf/dog_backwards_trot",
+            "a2perf/dog_trot",
+            "a2perf/hopturn",
+            "a2perf/sidesteps",
+            "kine2go_perturbed/ai4_dog_canter/traj_0002",
+            "kine2go_perturbed/ai4_dog_canter/traj_0008",
+            "kine2go_perturbed/ai4_dog_canter/traj_0010",
+            "kine2go_perturbed/ai4_dog_canter/traj_0011",
+            "kine2go_perturbed/ai4_dog_canter/traj_0019",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0004",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0007",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+          ],
+          "oob_takes": [
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_04",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_01",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_04",
+            "kine2go_perturbed/ai4_dog_canter/traj_0014",
+            "kine2go_perturbed/ai4_dog_canter/traj_0017",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0000",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0003"
+          ],
+          "inbag_pairs": 376,
+          "oob_pairs": 2,
+          "train_corruptions": 36,
+          "best_oob_loss": 0.610122799873352,
+          "epochs": [
+            {
+              "epoch": 1,
+              "loss": 1.6441173752148945,
+              "oob_loss": 0.7211477756500244
+            },
+            {
+              "epoch": 2,
+              "loss": 1.485153612991174,
+              "oob_loss": 0.719802737236023
+            },
+            {
+              "epoch": 3,
+              "loss": 1.5090363671382268,
+              "oob_loss": 0.7459686994552612
+            },
+            {
+              "epoch": 4,
+              "loss": 1.0906364172697067,
+              "oob_loss": 0.6833654046058655
+            },
+            {
+              "epoch": 5,
+              "loss": 1.088894580801328,
+              "oob_loss": 0.610122799873352
+            },
+            {
+              "epoch": 6,
+              "loss": 0.9788677642742792,
+              "oob_loss": 0.7189845442771912
+            },
+            {
+              "epoch": 7,
+              "loss": 1.0350020254651706,
+              "oob_loss": 0.8133574724197388
+            },
+            {
+              "epoch": 8,
+              "loss": 0.8542260775963465,
+              "oob_loss": 0.7952003479003906
+            },
+            {
+              "epoch": 9,
+              "loss": 0.8867182781298956,
+              "oob_loss": 0.8733516931533813
+            },
+            {
+              "epoch": 10,
+              "loss": 0.8289601827661196,
+              "oob_loss": 0.841742753982544
+            },
+            {
+              "epoch": 11,
+              "loss": 0.7946517467498779,
+              "oob_loss": 0.849373459815979
+            }
+          ]
+        },
+        {
+          "seed": 20261407,
+          "inbag_takes": [
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_00",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_01",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_02",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_03",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_05",
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_06",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_00",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_01",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_04",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_05",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_06",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_07",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_00",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_01",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_02",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_03",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_04",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_05",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_06",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_00",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_02",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_03",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_04",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_06",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_07",
+            "a2perf/dog_backwards_trot",
+            "a2perf/dog_trot",
+            "a2perf/sidesteps",
+            "kine2go_perturbed/ai4_dog_canter/traj_0002",
+            "kine2go_perturbed/ai4_dog_canter/traj_0008",
+            "kine2go_perturbed/ai4_dog_canter/traj_0010",
+            "kine2go_perturbed/ai4_dog_canter/traj_0011",
+            "kine2go_perturbed/ai4_dog_canter/traj_0014",
+            "kine2go_perturbed/ai4_dog_canter/traj_0017",
+            "kine2go_perturbed/ai4_dog_canter/traj_0019",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0000",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0003",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0004",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+          ],
+          "oob_takes": [
+            "MuJoCo/sim/unitree_go1_train_steady_collapse_04",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_02",
+            "MuJoCo/sim/unitree_go1_train_transitional_collapse_03",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_01",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_05",
+            "a2perf/hopturn",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0007"
+          ],
+          "inbag_pairs": 355,
+          "oob_pairs": 8,
+          "train_corruptions": 36,
+          "best_oob_loss": 0.7043507099151611,
+          "epochs": [
+            {
+              "epoch": 1,
+              "loss": 1.967342936474344,
+              "oob_loss": 1.2023406028747559
+            },
+            {
+              "epoch": 2,
+              "loss": 1.796218374501104,
+              "oob_loss": 1.0832836627960205
+            },
+            {
+              "epoch": 3,
+              "loss": 1.471936267355214,
+              "oob_loss": 0.9992234706878662
+            },
+            {
+              "epoch": 4,
+              "loss": 1.4450241716011711,
+              "oob_loss": 1.031044840812683
+            },
+            {
+              "epoch": 5,
+              "loss": 1.6205366331598032,
+              "oob_loss": 1.0008907318115234
+            },
+            {
+              "epoch": 6,
+              "loss": 1.6376459287560505,
+              "oob_loss": 0.9718837738037109
+            },
+            {
+              "epoch": 7,
+              "loss": 1.5897698661555415,
+              "oob_loss": 0.9479931592941284
+            },
+            {
+              "epoch": 8,
+              "loss": 1.5845699154812356,
+              "oob_loss": 0.9251645803451538
+            },
+            {
+              "epoch": 9,
+              "loss": 1.534028965493907,
+              "oob_loss": 0.9055700302124023
+            },
+            {
+              "epoch": 10,
+              "loss": 1.5226451106693433,
+              "oob_loss": 0.8898816108703613
+            },
+            {
+              "epoch": 11,
+              "loss": 1.3524922287982444,
+              "oob_loss": 0.8105766773223877
+            },
+            {
+              "epoch": 12,
+              "loss": 1.0186836330786995,
+              "oob_loss": 0.7586691379547119
+            },
+            {
+              "epoch": 13,
+              "loss": 0.9675537581029146,
+              "oob_loss": 0.7697098255157471
+            },
+            {
+              "epoch": 14,
+              "loss": 0.9255725430405658,
+              "oob_loss": 0.738778829574585
+            },
+            {
+              "epoch": 15,
+              "loss": 0.9576975521834,
+              "oob_loss": 0.756048321723938
+            },
+            {
+              "epoch": 16,
+              "loss": 0.8927774118340533,
+              "oob_loss": 0.7242212295532227
+            },
+            {
+              "epoch": 17,
+              "loss": 0.8553669426752173,
+              "oob_loss": 0.714554488658905
+            },
+            {
+              "epoch": 18,
+              "loss": 0.8584459087123042,
+              "oob_loss": 0.7158876657485962
+            },
+            {
+              "epoch": 19,
+              "loss": 0.8099809548129207,
+              "oob_loss": 0.7107639312744141
+            },
+            {
+              "epoch": 20,
+              "loss": 0.8525540854619897,
+              "oob_loss": 0.7151588201522827
+            },
+            {
+              "epoch": 21,
+              "loss": 0.843362922253816,
+              "oob_loss": 0.7154991626739502
+            },
+            {
+              "epoch": 22,
+              "loss": 0.8146058580149775,
+              "oob_loss": 0.7181637287139893
+            },
+            {
+              "epoch": 23,
+              "loss": 0.7953600572503131,
+              "oob_loss": 0.7120602130889893
+            },
+            {
+              "epoch": 24,
+              "loss": 0.7912888526916504,
+              "oob_loss": 0.7043507099151611
+            },
+            {
+              "epoch": 25,
+              "loss": 0.8350945970286494,
+              "oob_loss": 0.7088611721992493
+            }
+          ]
+        }
+      ],
+      "test": {
+        "pairs": 49,
+        "both_bad_excluded": 1,
+        "overall_three_class": {
+          "correct": 28,
+          "count": 48,
+          "accuracy": 0.5833333333333334
+        },
+        "binary": {
+          "correct": 36,
+          "count": 39,
+          "accuracy": 0.9230769230769231
+        },
+        "unanimous_binary": {
+          "correct": 27,
+          "count": 28,
+          "accuracy": 0.9642857142857143
+        },
+        "cross_embodiment": {
+          "correct": 0,
+          "count": 0,
+          "accuracy": null
+        },
+        "per_regime": {
+          "steady": {
+            "correct": 22,
+            "count": 23,
+            "accuracy": 0.9565217391304348
+          },
+          "transitional": {
+            "correct": 14,
+            "count": 16,
+            "accuracy": 0.875
+          }
+        },
+        "per_robot": {
+          "unitree_go2": {
+            "correct": 0,
+            "count": 0,
+            "accuracy": null
+          },
+          "google_barkour_vb": {
+            "correct": 36,
+            "count": 39,
+            "accuracy": 0.9230769230769231
+          },
+          "unitree_go1": {
+            "correct": 0,
+            "count": 0,
+            "accuracy": null
+          }
+        },
+        "tie_count": 9,
+        "tie_probability_mae": 0.023744795048057748,
+        "tie_mean_probability": 0.5075370804602044,
+        "before": {
+          "nll": 0.5013018061871705,
+          "bins": [
+            {
+              "count": 4,
+              "predicted": 0.16972394481412578,
+              "observed": 0.0
+            },
+            {
+              "count": 4,
+              "predicted": 0.20947692427941092,
+              "observed": 0.0
+            },
+            {
+              "count": 3,
+              "predicted": 0.30899868121949087,
+              "observed": 0.0
+            },
+            {
+              "count": 5,
+              "predicted": 0.47525121603540754,
+              "observed": 0.3
+            },
+            {
+              "count": 24,
+              "predicted": 0.5276961021853789,
+              "observed": 0.75
+            },
+            {
+              "count": 2,
+              "predicted": 0.6761183911055428,
+              "observed": 1.0
+            },
+            {
+              "count": 2,
+              "predicted": 0.7529450015972096,
+              "observed": 1.0
+            },
+            {
+              "count": 4,
+              "predicted": 0.8231841586515065,
+              "observed": 1.0
+            }
+          ],
+          "ece": 0.21884345266143815,
+          "binary_nll": 0.45666125869006013,
+          "binary_reliability": {
+            "bins": [
+              {
+                "count": 4,
+                "predicted": 0.16972394481412578,
+                "observed": 0.0
+              },
+              {
+                "count": 4,
+                "predicted": 0.20947692427941092,
+                "observed": 0.0
+              },
+              {
+                "count": 3,
+                "predicted": 0.30899868121949087,
+                "observed": 0.0
+              },
+              {
+                "count": 2,
+                "predicted": 0.47459539791118877,
+                "observed": 0.0
+              },
+              {
+                "count": 18,
+                "predicted": 0.5291076673701064,
+                "observed": 0.8333333333333334
+              },
+              {
+                "count": 2,
+                "predicted": 0.6761183911055428,
+                "observed": 1.0
+              },
+              {
+                "count": 2,
+                "predicted": 0.7529450015972096,
+                "observed": 1.0
+              },
+              {
+                "count": 4,
+                "predicted": 0.8231841586515065,
+                "observed": 1.0
+              }
+            ],
+            "ece": 0.27482535597901414
+          }
+        },
+        "after": {
+          "nll": 0.5013018061871705,
+          "bins": [
+            {
+              "count": 4,
+              "predicted": 0.16972394481412578,
+              "observed": 0.0
+            },
+            {
+              "count": 4,
+              "predicted": 0.20947692427941092,
+              "observed": 0.0
+            },
+            {
+              "count": 3,
+              "predicted": 0.30899868121949087,
+              "observed": 0.0
+            },
+            {
+              "count": 5,
+              "predicted": 0.47525121603540754,
+              "observed": 0.3
+            },
+            {
+              "count": 24,
+              "predicted": 0.5276961021853789,
+              "observed": 0.75
+            },
+            {
+              "count": 2,
+              "predicted": 0.6761183911055428,
+              "observed": 1.0
+            },
+            {
+              "count": 2,
+              "predicted": 0.7529450015972096,
+              "observed": 1.0
+            },
+            {
+              "count": 4,
+              "predicted": 0.8231841586515065,
+              "observed": 1.0
+            }
+          ],
+          "ece": 0.21884345266143815,
+          "binary_nll": 0.45666125869006013,
+          "binary_reliability": {
+            "bins": [
+              {
+                "count": 4,
+                "predicted": 0.16972394481412578,
+                "observed": 0.0
+              },
+              {
+                "count": 4,
+                "predicted": 0.20947692427941092,
+                "observed": 0.0
+              },
+              {
+                "count": 3,
+                "predicted": 0.30899868121949087,
+                "observed": 0.0
+              },
+              {
+                "count": 2,
+                "predicted": 0.47459539791118877,
+                "observed": 0.0
+              },
+              {
+                "count": 18,
+                "predicted": 0.5291076673701064,
+                "observed": 0.8333333333333334
+              },
+              {
+                "count": 2,
+                "predicted": 0.6761183911055428,
+                "observed": 1.0
+              },
+              {
+                "count": 2,
+                "predicted": 0.7529450015972096,
+                "observed": 1.0
+              },
+              {
+                "count": 4,
+                "predicted": 0.8231841586515065,
+                "observed": 1.0
+              }
+            ],
+            "ece": 0.27482535597901414
+          }
+        }
+      },
+      "identity_probe": {
+        "chance": 0.3333333333333333,
+        "train_count": 216,
+        "test_count": 72,
+        "accuracy": 0.9722222222222222,
+        "feature": "normalized mean member h",
+        "method": "three-class ridge, alpha=1, train-only standardization"
+      }
+    },
+    "unitree_go1": {
+      "train_pairs": 450,
+      "members": [
+        {
+          "seed": 20261506,
+          "inbag_takes": [
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_00",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_02",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_03",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_04",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_05",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_06",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_02",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_03",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_04",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_06",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_07",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_00",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_01",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_02",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_03",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_04",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_05",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_00",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_01",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_02",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_03",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_04",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_05",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_06",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_07",
+            "a2perf/dog_backwards_trot",
+            "a2perf/dog_trot",
+            "a2perf/sidesteps",
+            "kine2go_perturbed/ai4_dog_canter/traj_0002",
+            "kine2go_perturbed/ai4_dog_canter/traj_0008",
+            "kine2go_perturbed/ai4_dog_canter/traj_0010",
+            "kine2go_perturbed/ai4_dog_canter/traj_0011",
+            "kine2go_perturbed/ai4_dog_canter/traj_0014",
+            "kine2go_perturbed/ai4_dog_canter/traj_0017",
+            "kine2go_perturbed/ai4_dog_canter/traj_0019",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0000",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0003",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0004",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0007",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+          ],
+          "oob_takes": [
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_01",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_00",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_01",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_05",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_06",
+            "a2perf/hopturn",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019"
+          ],
+          "inbag_pairs": 351,
+          "oob_pairs": 5,
+          "train_corruptions": 36,
+          "best_oob_loss": 0.2933975160121918,
+          "epochs": [
+            {
+              "epoch": 1,
+              "loss": 1.9319814172658054,
+              "oob_loss": 0.9199716448783875
+            },
+            {
+              "epoch": 2,
+              "loss": 2.047602279619737,
+              "oob_loss": 0.9190449714660645
+            },
+            {
+              "epoch": 3,
+              "loss": 1.9490290609273044,
+              "oob_loss": 0.7941626310348511
+            },
+            {
+              "epoch": 4,
+              "loss": 1.8115442178466103,
+              "oob_loss": 0.9208953976631165
+            },
+            {
+              "epoch": 5,
+              "loss": 1.66687349839644,
+              "oob_loss": 0.9163848161697388
+            },
+            {
+              "epoch": 6,
+              "loss": 1.73535940322009,
+              "oob_loss": 0.8901335000991821
+            },
+            {
+              "epoch": 7,
+              "loss": 1.6741697842424565,
+              "oob_loss": 0.4644266664981842
+            },
+            {
+              "epoch": 8,
+              "loss": 1.2708826688202945,
+              "oob_loss": 0.6027576327323914
+            },
+            {
+              "epoch": 9,
+              "loss": 1.3051687506112186,
+              "oob_loss": 0.38769346475601196
+            },
+            {
+              "epoch": 10,
+              "loss": 1.2396548363295468,
+              "oob_loss": 0.356208860874176
+            },
+            {
+              "epoch": 11,
+              "loss": 1.1939081739295612,
+              "oob_loss": 0.33942726254463196
+            },
+            {
+              "epoch": 12,
+              "loss": 1.174040745605122,
+              "oob_loss": 0.3327884376049042
+            },
+            {
+              "epoch": 13,
+              "loss": 1.0045110231096095,
+              "oob_loss": 0.326323926448822
+            },
+            {
+              "epoch": 14,
+              "loss": 1.0421425320885398,
+              "oob_loss": 0.35435813665390015
+            },
+            {
+              "epoch": 15,
+              "loss": 1.0080248848958449,
+              "oob_loss": 0.32260817289352417
+            },
+            {
+              "epoch": 16,
+              "loss": 0.9635703048922799,
+              "oob_loss": 0.3201657235622406
+            },
+            {
+              "epoch": 17,
+              "loss": 1.0558918064290828,
+              "oob_loss": 0.3304833471775055
+            },
+            {
+              "epoch": 18,
+              "loss": 0.9856125170534308,
+              "oob_loss": 0.3057660758495331
+            },
+            {
+              "epoch": 19,
+              "loss": 1.0117812048305164,
+              "oob_loss": 0.3191356956958771
+            },
+            {
+              "epoch": 20,
+              "loss": 0.9859282076358795,
+              "oob_loss": 0.30156952142715454
+            },
+            {
+              "epoch": 21,
+              "loss": 1.017812642184171,
+              "oob_loss": 0.29860931634902954
+            },
+            {
+              "epoch": 22,
+              "loss": 0.9574933404272253,
+              "oob_loss": 0.2967391312122345
+            },
+            {
+              "epoch": 23,
+              "loss": 0.9491154009645636,
+              "oob_loss": 0.30642813444137573
+            },
+            {
+              "epoch": 24,
+              "loss": 0.9990060573274439,
+              "oob_loss": 0.29431459307670593
+            },
+            {
+              "epoch": 25,
+              "loss": 1.029222846031189,
+              "oob_loss": 0.2933975160121918
+            }
+          ]
+        },
+        {
+          "seed": 20261507,
+          "inbag_takes": [
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_01",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_02",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_03",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_04",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_05",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_00",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_01",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_02",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_03",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_05",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_06",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_07",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_00",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_01",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_02",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_03",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_04",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_05",
+            "MuJoCo/sim/unitree_go2_train_steady_collapse_06",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_00",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_02",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_03",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_04",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_05",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_06",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_07",
+            "a2perf/hopturn",
+            "a2perf/sidesteps",
+            "kine2go_perturbed/ai4_dog_canter/traj_0008",
+            "kine2go_perturbed/ai4_dog_canter/traj_0010",
+            "kine2go_perturbed/ai4_dog_canter/traj_0014",
+            "kine2go_perturbed/ai4_dog_canter/traj_0017",
+            "kine2go_perturbed/ai4_dog_canter/traj_0019",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0000",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0003",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0004",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0007",
+            "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+          ],
+          "oob_takes": [
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_00",
+            "MuJoCo/sim/google_barkour_vb_train_steady_collapse_06",
+            "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_04",
+            "MuJoCo/sim/unitree_go2_train_transitional_collapse_01",
+            "a2perf/dog_backwards_trot",
+            "a2perf/dog_trot",
+            "kine2go_perturbed/ai4_dog_canter/traj_0002",
+            "kine2go_perturbed/ai4_dog_canter/traj_0011",
+            "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012"
+          ],
+          "inbag_pairs": 190,
+          "oob_pairs": 59,
+          "train_corruptions": 12,
+          "best_oob_loss": 0.6430485844612122,
+          "epochs": [
+            {
+              "epoch": 1,
+              "loss": 1.9782575170199077,
+              "oob_loss": 0.6832740306854248
+            },
+            {
+              "epoch": 2,
+              "loss": 1.8427630464235942,
+              "oob_loss": 0.6832773089408875
+            },
+            {
+              "epoch": 3,
+              "loss": 1.7997911473115284,
+              "oob_loss": 0.6830412745475769
+            },
+            {
+              "epoch": 4,
+              "loss": 1.7429117560386658,
+              "oob_loss": 0.6795929074287415
+            },
+            {
+              "epoch": 5,
+              "loss": 1.7900169491767883,
+              "oob_loss": 0.6635982990264893
+            },
+            {
+              "epoch": 6,
+              "loss": 1.396206756432851,
+              "oob_loss": 0.6483835577964783
+            },
+            {
+              "epoch": 7,
+              "loss": 1.2855644722779591,
+              "oob_loss": 0.6478682160377502
+            },
+            {
+              "epoch": 8,
+              "loss": 1.1906166275342305,
+              "oob_loss": 0.6471954584121704
+            },
+            {
+              "epoch": 9,
+              "loss": 1.342872013648351,
+              "oob_loss": 0.6512368321418762
+            },
+            {
+              "epoch": 10,
+              "loss": 1.223345438639323,
+              "oob_loss": 0.6464245319366455
+            },
+            {
+              "epoch": 11,
+              "loss": 1.3043419321378071,
+              "oob_loss": 0.6559004187583923
+            },
+            {
+              "epoch": 12,
+              "loss": 1.3320813675721486,
+              "oob_loss": 0.6485423445701599
+            },
+            {
+              "epoch": 13,
+              "loss": 1.062176947792371,
+              "oob_loss": 0.6451887488365173
+            },
+            {
+              "epoch": 14,
+              "loss": 1.307180568575859,
+              "oob_loss": 0.644456148147583
+            },
+            {
+              "epoch": 15,
+              "loss": 0.9930422951777776,
+              "oob_loss": 0.6432615518569946
+            },
+            {
+              "epoch": 16,
+              "loss": 0.9124154696861903,
+              "oob_loss": 0.6433091759681702
+            },
+            {
+              "epoch": 17,
+              "loss": 0.9533098141352335,
+              "oob_loss": 0.6441959738731384
+            },
+            {
+              "epoch": 18,
+              "loss": 1.0324920564889908,
+              "oob_loss": 0.6439473032951355
+            },
+            {
+              "epoch": 19,
+              "loss": 0.9113523264726003,
+              "oob_loss": 0.643555223941803
+            },
+            {
+              "epoch": 20,
+              "loss": 1.0095065236091614,
+              "oob_loss": 0.6430485844612122
+            },
+            {
+              "epoch": 21,
+              "loss": 1.073882520198822,
+              "oob_loss": 0.6432855725288391
+            },
+            {
+              "epoch": 22,
+              "loss": 0.9846497823794683,
+              "oob_loss": 0.6433663368225098
+            },
+            {
+              "epoch": 23,
+              "loss": 0.8258917182683945,
+              "oob_loss": 0.6435681581497192
+            },
+            {
+              "epoch": 24,
+              "loss": 0.9300474127133688,
+              "oob_loss": 0.6435582041740417
+            },
+            {
+              "epoch": 25,
+              "loss": 0.9340453992287318,
+              "oob_loss": 0.6435608863830566
+            }
+          ]
+        }
+      ],
+      "test": {
+        "pairs": 46,
+        "both_bad_excluded": 2,
+        "overall_three_class": {
+          "correct": 22,
+          "count": 44,
+          "accuracy": 0.5
+        },
+        "binary": {
+          "correct": 32,
+          "count": 36,
+          "accuracy": 0.8888888888888888
+        },
+        "unanimous_binary": {
+          "correct": 25,
+          "count": 27,
+          "accuracy": 0.9259259259259259
+        },
+        "cross_embodiment": {
+          "correct": 0,
+          "count": 0,
+          "accuracy": null
+        },
+        "per_regime": {
+          "steady": {
+            "correct": 20,
+            "count": 22,
+            "accuracy": 0.9090909090909091
+          },
+          "transitional": {
+            "correct": 12,
+            "count": 14,
+            "accuracy": 0.8571428571428571
+          }
+        },
+        "per_robot": {
+          "unitree_go2": {
+            "correct": 0,
+            "count": 0,
+            "accuracy": null
+          },
+          "google_barkour_vb": {
+            "correct": 0,
+            "count": 0,
+            "accuracy": null
+          },
+          "unitree_go1": {
+            "correct": 32,
+            "count": 36,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "tie_count": 8,
+        "tie_probability_mae": 0.03240788531486403,
+        "tie_mean_probability": 0.4796099708333554,
+        "before": {
+          "nll": 0.5027220379026247,
+          "bins": [
+            {
+              "count": 3,
+              "predicted": 0.15587842886054484,
+              "observed": 0.0
+            },
+            {
+              "count": 2,
+              "predicted": 0.2325270902378626,
+              "observed": 0.0
+            },
+            {
+              "count": 1,
+              "predicted": 0.39033155947075704,
+              "observed": 1.0
+            },
+            {
+              "count": 9,
+              "predicted": 0.45913917749616334,
+              "observed": 0.6111111111111112
+            },
+            {
+              "count": 20,
+              "predicted": 0.549032963018426,
+              "observed": 0.925
+            },
+            {
+              "count": 3,
+              "predicted": 0.7709435561308657,
+              "observed": 1.0
+            },
+            {
+              "count": 5,
+              "predicted": 0.8435484020037631,
+              "observed": 1.0
+            },
+            {
+              "count": 1,
+              "predicted": 0.9068580301935377,
+              "observed": 1.0
+            }
+          ],
+          "ece": 0.27254580320790145,
+          "binary_nll": 0.45966504818726267,
+          "binary_reliability": {
+            "bins": [
+              {
+                "count": 3,
+                "predicted": 0.15587842886054484,
+                "observed": 0.0
+              },
+              {
+                "count": 2,
+                "predicted": 0.2325270902378626,
+                "observed": 0.0
+              },
+              {
+                "count": 1,
+                "predicted": 0.39033155947075704,
+                "observed": 1.0
+              },
+              {
+                "count": 4,
+                "predicted": 0.46086106384787623,
+                "observed": 0.75
+              },
+              {
+                "count": 17,
+                "predicted": 0.5548581079868025,
+                "observed": 1.0
+              },
+              {
+                "count": 3,
+                "predicted": 0.7709435561308657,
+                "observed": 1.0
+              },
+              {
+                "count": 5,
+                "predicted": 0.8435484020037631,
+                "observed": 1.0
+              },
+              {
+                "count": 1,
+                "predicted": 0.9068580301935377,
+                "observed": 1.0
+              }
+            ],
+            "ece": 0.3285804196615141
+          }
+        },
+        "after": {
+          "nll": 0.5027220379026247,
+          "bins": [
+            {
+              "count": 3,
+              "predicted": 0.15587842886054484,
+              "observed": 0.0
+            },
+            {
+              "count": 2,
+              "predicted": 0.2325270902378626,
+              "observed": 0.0
+            },
+            {
+              "count": 1,
+              "predicted": 0.39033155947075704,
+              "observed": 1.0
+            },
+            {
+              "count": 9,
+              "predicted": 0.45913917749616334,
+              "observed": 0.6111111111111112
+            },
+            {
+              "count": 20,
+              "predicted": 0.549032963018426,
+              "observed": 0.925
+            },
+            {
+              "count": 3,
+              "predicted": 0.7709435561308657,
+              "observed": 1.0
+            },
+            {
+              "count": 5,
+              "predicted": 0.8435484020037631,
+              "observed": 1.0
+            },
+            {
+              "count": 1,
+              "predicted": 0.9068580301935377,
+              "observed": 1.0
+            }
+          ],
+          "ece": 0.27254580320790145,
+          "binary_nll": 0.45966504818726267,
+          "binary_reliability": {
+            "bins": [
+              {
+                "count": 3,
+                "predicted": 0.15587842886054484,
+                "observed": 0.0
+              },
+              {
+                "count": 2,
+                "predicted": 0.2325270902378626,
+                "observed": 0.0
+              },
+              {
+                "count": 1,
+                "predicted": 0.39033155947075704,
+                "observed": 1.0
+              },
+              {
+                "count": 4,
+                "predicted": 0.46086106384787623,
+                "observed": 0.75
+              },
+              {
+                "count": 17,
+                "predicted": 0.5548581079868025,
+                "observed": 1.0
+              },
+              {
+                "count": 3,
+                "predicted": 0.7709435561308657,
+                "observed": 1.0
+              },
+              {
+                "count": 5,
+                "predicted": 0.8435484020037631,
+                "observed": 1.0
+              },
+              {
+                "count": 1,
+                "predicted": 0.9068580301935377,
+                "observed": 1.0
+              }
+            ],
+            "ece": 0.3285804196615141
+          }
+        }
+      },
+      "identity_probe": {
+        "chance": 0.3333333333333333,
+        "train_count": 216,
+        "test_count": 72,
+        "accuracy": 0.8055555555555556,
+        "feature": "normalized mean member h",
+        "method": "three-class ridge, alpha=1, train-only standardization"
+      }
+    }
+  },
+  "final_members": [
+    {
+      "seed": 20261206,
+      "inbag_takes": [
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_00",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_01",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_02",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_03",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_04",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_05",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_06",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_00",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_01",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_02",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_03",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_04",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_05",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_06",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_07",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_00",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_01",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_03",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_04",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_06",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_00",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_03",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_04",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_06",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_07",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_03",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_05",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_00",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_03",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_05",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_07",
+        "a2perf/dog_trot",
+        "a2perf/hopturn",
+        "kine2go_perturbed/ai4_dog_canter/traj_0002",
+        "kine2go_perturbed/ai4_dog_canter/traj_0008",
+        "kine2go_perturbed/ai4_dog_canter/traj_0011",
+        "kine2go_perturbed/ai4_dog_canter/traj_0017",
+        "kine2go_perturbed/ai4_dog_canter/traj_0019",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0000",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0004",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0007",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+      ],
+      "oob_takes": [
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_00",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_06",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_06",
+        "a2perf/dog_backwards_trot",
+        "a2perf/sidesteps",
+        "kine2go_perturbed/ai4_dog_canter/traj_0010",
+        "kine2go_perturbed/ai4_dog_canter/traj_0014",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0003"
+      ],
+      "inbag_pairs": 322,
+      "oob_pairs": 92,
+      "train_corruptions": 18,
+      "best_oob_loss": 0.7682136297225952,
+      "epochs": [
+        {
+          "epoch": 1,
+          "loss": 1.6457810969579787,
+          "oob_loss": 1.099365472793579
+        },
+        {
+          "epoch": 2,
+          "loss": 1.5645454270499093,
+          "oob_loss": 1.0311870574951172
+        },
+        {
+          "epoch": 3,
+          "loss": 1.125369818437667,
+          "oob_loss": 1.0234062671661377
+        },
+        {
+          "epoch": 4,
+          "loss": 1.3088741359256564,
+          "oob_loss": 0.9609146118164062
+        },
+        {
+          "epoch": 5,
+          "loss": 1.44136362132572,
+          "oob_loss": 0.9455562233924866
+        },
+        {
+          "epoch": 6,
+          "loss": 1.0664939880371094,
+          "oob_loss": 0.9327571392059326
+        },
+        {
+          "epoch": 7,
+          "loss": 0.9441884500639779,
+          "oob_loss": 0.9217203259468079
+        },
+        {
+          "epoch": 8,
+          "loss": 0.9544258969170707,
+          "oob_loss": 0.854771614074707
+        },
+        {
+          "epoch": 9,
+          "loss": 0.9606499075889587,
+          "oob_loss": 0.876745879650116
+        },
+        {
+          "epoch": 10,
+          "loss": 1.1100942009971255,
+          "oob_loss": 0.7682136297225952
+        },
+        {
+          "epoch": 11,
+          "loss": 1.0319068971134366,
+          "oob_loss": 0.8197174668312073
+        },
+        {
+          "epoch": 12,
+          "loss": 0.8882081082889012,
+          "oob_loss": 0.8383804559707642
+        },
+        {
+          "epoch": 13,
+          "loss": 0.9532533827282134,
+          "oob_loss": 0.8218075037002563
+        },
+        {
+          "epoch": 14,
+          "loss": 0.7781986736115956,
+          "oob_loss": 0.812875509262085
+        },
+        {
+          "epoch": 15,
+          "loss": 0.7949947061992827,
+          "oob_loss": 0.8098123073577881
+        },
+        {
+          "epoch": 16,
+          "loss": 0.7823127848761422,
+          "oob_loss": 0.803584635257721
+        }
+      ]
+    },
+    {
+      "seed": 20261207,
+      "inbag_takes": [
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_00",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_01",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_03",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_04",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_05",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_06",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_00",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_01",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_02",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_03",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_04",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_05",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_06",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_07",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_03",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_04",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_06",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_00",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_01",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_03",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_04",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_06",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_07",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_00",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_03",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_05",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_00",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_03",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_05",
+        "a2perf/dog_backwards_trot",
+        "a2perf/dog_trot",
+        "a2perf/hopturn",
+        "a2perf/sidesteps",
+        "kine2go_perturbed/ai4_dog_canter/traj_0002",
+        "kine2go_perturbed/ai4_dog_canter/traj_0008",
+        "kine2go_perturbed/ai4_dog_canter/traj_0014",
+        "kine2go_perturbed/ai4_dog_canter/traj_0017",
+        "kine2go_perturbed/ai4_dog_canter/traj_0019",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0000",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0003",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0004",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0007",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+      ],
+      "oob_takes": [
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_00",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_06",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_06",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_07",
+        "kine2go_perturbed/ai4_dog_canter/traj_0010",
+        "kine2go_perturbed/ai4_dog_canter/traj_0011",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008"
+      ],
+      "inbag_pairs": 630,
+      "oob_pairs": 8,
+      "train_corruptions": 54,
+      "best_oob_loss": 0.44037294387817383,
+      "epochs": [
+        {
+          "epoch": 1,
+          "loss": 2.2362111479043962,
+          "oob_loss": 1.197527527809143
+        },
+        {
+          "epoch": 2,
+          "loss": 1.7090653151273727,
+          "oob_loss": 0.7636794447898865
+        },
+        {
+          "epoch": 3,
+          "loss": 1.4677780896425248,
+          "oob_loss": 0.7532706260681152
+        },
+        {
+          "epoch": 4,
+          "loss": 1.2446572050452231,
+          "oob_loss": 0.6936318278312683
+        },
+        {
+          "epoch": 5,
+          "loss": 1.1197405084967613,
+          "oob_loss": 0.6396139860153198
+        },
+        {
+          "epoch": 6,
+          "loss": 1.123017679154873,
+          "oob_loss": 0.5971433520317078
+        },
+        {
+          "epoch": 7,
+          "loss": 1.1238393425941466,
+          "oob_loss": 0.5644513964653015
+        },
+        {
+          "epoch": 8,
+          "loss": 0.9790448799729348,
+          "oob_loss": 0.5408149361610413
+        },
+        {
+          "epoch": 9,
+          "loss": 1.0762223899364471,
+          "oob_loss": 0.5232785940170288
+        },
+        {
+          "epoch": 10,
+          "loss": 1.0186077028512954,
+          "oob_loss": 0.5081138014793396
+        },
+        {
+          "epoch": 11,
+          "loss": 0.9409542620182038,
+          "oob_loss": 0.44224584102630615
+        },
+        {
+          "epoch": 12,
+          "loss": 0.9495955437421799,
+          "oob_loss": 0.48634928464889526
+        },
+        {
+          "epoch": 13,
+          "loss": 0.8864849537611008,
+          "oob_loss": 0.4820016026496887
+        },
+        {
+          "epoch": 14,
+          "loss": 0.913787791132927,
+          "oob_loss": 0.48998957872390747
+        },
+        {
+          "epoch": 15,
+          "loss": 0.8339951932430267,
+          "oob_loss": 0.48273131251335144
+        },
+        {
+          "epoch": 16,
+          "loss": 0.8321900174021721,
+          "oob_loss": 0.4592304527759552
+        },
+        {
+          "epoch": 17,
+          "loss": 0.8535656958818436,
+          "oob_loss": 0.44037294387817383
+        },
+        {
+          "epoch": 18,
+          "loss": 0.8743456363677978,
+          "oob_loss": 0.47039833664894104
+        },
+        {
+          "epoch": 19,
+          "loss": 0.7801907628774643,
+          "oob_loss": 0.44518500566482544
+        },
+        {
+          "epoch": 20,
+          "loss": 0.8179133892059326,
+          "oob_loss": 0.4640344977378845
+        },
+        {
+          "epoch": 21,
+          "loss": 0.8111760050058365,
+          "oob_loss": 0.44788581132888794
+        },
+        {
+          "epoch": 22,
+          "loss": 0.8198741465806961,
+          "oob_loss": 0.44219478964805603
+        },
+        {
+          "epoch": 23,
+          "loss": 0.776082168519497,
+          "oob_loss": 0.47483861446380615
+        }
+      ]
+    },
+    {
+      "seed": 20261208,
+      "inbag_takes": [
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_00",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_01",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_02",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_03",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_04",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_05",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_06",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_00",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_01",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_03",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_04",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_05",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_06",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_07",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_00",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_01",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_03",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_04",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_06",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_00",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_01",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_04",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_06",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_07",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_00",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_03",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_05",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_06",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_00",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_03",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_05",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_07",
+        "a2perf/dog_backwards_trot",
+        "a2perf/dog_trot",
+        "kine2go_perturbed/ai4_dog_canter/traj_0002",
+        "kine2go_perturbed/ai4_dog_canter/traj_0010",
+        "kine2go_perturbed/ai4_dog_canter/traj_0014",
+        "kine2go_perturbed/ai4_dog_canter/traj_0017",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0000",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0003",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0004"
+      ],
+      "oob_takes": [
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_03",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_06",
+        "a2perf/hopturn",
+        "a2perf/sidesteps",
+        "kine2go_perturbed/ai4_dog_canter/traj_0008",
+        "kine2go_perturbed/ai4_dog_canter/traj_0011",
+        "kine2go_perturbed/ai4_dog_canter/traj_0019",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0007",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+      ],
+      "inbag_pairs": 377,
+      "oob_pairs": 52,
+      "train_corruptions": 36,
+      "best_oob_loss": 0.8505328893661499,
+      "epochs": [
+        {
+          "epoch": 1,
+          "loss": 1.9358038355906804,
+          "oob_loss": 1.2424492835998535
+        },
+        {
+          "epoch": 2,
+          "loss": 1.6488999873399734,
+          "oob_loss": 1.2224900722503662
+        },
+        {
+          "epoch": 3,
+          "loss": 1.3821948294838269,
+          "oob_loss": 1.1716091632843018
+        },
+        {
+          "epoch": 4,
+          "loss": 1.2325831254323323,
+          "oob_loss": 1.1356757879257202
+        },
+        {
+          "epoch": 5,
+          "loss": 1.1764115542173386,
+          "oob_loss": 0.980335533618927
+        },
+        {
+          "epoch": 6,
+          "loss": 1.1140373796224594,
+          "oob_loss": 1.0375709533691406
+        },
+        {
+          "epoch": 7,
+          "loss": 0.9917883997162183,
+          "oob_loss": 1.0110129117965698
+        },
+        {
+          "epoch": 8,
+          "loss": 0.9353129764397939,
+          "oob_loss": 0.9992530345916748
+        },
+        {
+          "epoch": 9,
+          "loss": 0.8794138580560684,
+          "oob_loss": 0.9860488176345825
+        },
+        {
+          "epoch": 10,
+          "loss": 0.9085075135032336,
+          "oob_loss": 0.9404013156890869
+        },
+        {
+          "epoch": 11,
+          "loss": 0.8828821554780006,
+          "oob_loss": 0.9318469762802124
+        },
+        {
+          "epoch": 12,
+          "loss": 0.8683374598622322,
+          "oob_loss": 0.9448784589767456
+        },
+        {
+          "epoch": 13,
+          "loss": 0.8352846552928289,
+          "oob_loss": 0.9178376197814941
+        },
+        {
+          "epoch": 14,
+          "loss": 0.8619177912672361,
+          "oob_loss": 0.9232485294342041
+        },
+        {
+          "epoch": 15,
+          "loss": 0.8163620680570602,
+          "oob_loss": 0.9300992488861084
+        },
+        {
+          "epoch": 16,
+          "loss": 0.7635472317536672,
+          "oob_loss": 0.8994239568710327
+        },
+        {
+          "epoch": 17,
+          "loss": 0.8381270865599314,
+          "oob_loss": 0.907426118850708
+        },
+        {
+          "epoch": 18,
+          "loss": 0.7600507438182831,
+          "oob_loss": 0.912251353263855
+        },
+        {
+          "epoch": 19,
+          "loss": 0.8135950118303299,
+          "oob_loss": 0.8972466588020325
+        },
+        {
+          "epoch": 20,
+          "loss": 0.785425658027331,
+          "oob_loss": 0.879688024520874
+        },
+        {
+          "epoch": 21,
+          "loss": 0.819744773209095,
+          "oob_loss": 0.8505328893661499
+        },
+        {
+          "epoch": 22,
+          "loss": 0.8278238276640574,
+          "oob_loss": 0.880412757396698
+        },
+        {
+          "epoch": 23,
+          "loss": 0.7961008871595064,
+          "oob_loss": 0.8619774580001831
+        },
+        {
+          "epoch": 24,
+          "loss": 0.7460257510344187,
+          "oob_loss": 0.8837180137634277
+        },
+        {
+          "epoch": 25,
+          "loss": 0.7892851879199346,
+          "oob_loss": 0.8554964661598206
+        }
+      ]
+    },
+    {
+      "seed": 20261209,
+      "inbag_takes": [
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_00",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_01",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_02",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_03",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_04",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_05",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_06",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_00",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_02",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_03",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_04",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_06",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_07",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_00",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_03",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_04",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_00",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_01",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_03",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_06",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_07",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_00",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_05",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_00",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_03",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_06",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_07",
+        "a2perf/dog_backwards_trot",
+        "a2perf/hopturn",
+        "a2perf/sidesteps",
+        "kine2go_perturbed/ai4_dog_canter/traj_0002",
+        "kine2go_perturbed/ai4_dog_canter/traj_0010",
+        "kine2go_perturbed/ai4_dog_canter/traj_0011",
+        "kine2go_perturbed/ai4_dog_canter/traj_0014",
+        "kine2go_perturbed/ai4_dog_canter/traj_0017",
+        "kine2go_perturbed/ai4_dog_canter/traj_0019",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0000",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0003",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0004",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0007",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+      ],
+      "oob_takes": [
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_01",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_01",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_06",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_03",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_06",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_05",
+        "a2perf/dog_trot",
+        "kine2go_perturbed/ai4_dog_canter/traj_0008"
+      ],
+      "inbag_pairs": 454,
+      "oob_pairs": 23,
+      "train_corruptions": 36,
+      "best_oob_loss": 0.48192256689071655,
+      "epochs": [
+        {
+          "epoch": 1,
+          "loss": 2.0178060696042817,
+          "oob_loss": 0.6925836801528931
+        },
+        {
+          "epoch": 2,
+          "loss": 1.8318770548392986,
+          "oob_loss": 0.6149112582206726
+        },
+        {
+          "epoch": 3,
+          "loss": 1.5150401695021267,
+          "oob_loss": 0.5714782476425171
+        },
+        {
+          "epoch": 4,
+          "loss": 1.3539930602599834,
+          "oob_loss": 0.5625184178352356
+        },
+        {
+          "epoch": 5,
+          "loss": 1.2804852456882083,
+          "oob_loss": 0.5522617101669312
+        },
+        {
+          "epoch": 6,
+          "loss": 1.2476835415281098,
+          "oob_loss": 0.48192256689071655
+        },
+        {
+          "epoch": 7,
+          "loss": 1.0300516321741302,
+          "oob_loss": 0.5393445491790771
+        },
+        {
+          "epoch": 8,
+          "loss": 1.1315051707728156,
+          "oob_loss": 0.5470983982086182
+        },
+        {
+          "epoch": 9,
+          "loss": 1.0017545079362804,
+          "oob_loss": 0.5334003567695618
+        },
+        {
+          "epoch": 10,
+          "loss": 1.0523029812451066,
+          "oob_loss": 0.5174387097358704
+        },
+        {
+          "epoch": 11,
+          "loss": 0.9237865374006075,
+          "oob_loss": 0.5112035870552063
+        },
+        {
+          "epoch": 12,
+          "loss": 0.9074771424819683,
+          "oob_loss": 0.4948314130306244
+        }
+      ]
+    },
+    {
+      "seed": 20261210,
+      "inbag_takes": [
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_00",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_01",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_02",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_03",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_04",
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_05",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_01",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_03",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_06",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_07",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_00",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_01",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_03",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_04",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_06",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_00",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_01",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_03",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_04",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_06",
+        "MuJoCo/sim/unitree_go1_train_transitional_collapse_07",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_00",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_03",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_05",
+        "MuJoCo/sim/unitree_go2_train_steady_collapse_06",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_00",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_01",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_02",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_04",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_05",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_06",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_07",
+        "a2perf/dog_backwards_trot",
+        "a2perf/dog_trot",
+        "a2perf/hopturn",
+        "a2perf/sidesteps",
+        "kine2go_perturbed/ai4_dog_canter/traj_0008",
+        "kine2go_perturbed/ai4_dog_canter/traj_0010",
+        "kine2go_perturbed/ai4_dog_canter/traj_0011",
+        "kine2go_perturbed/ai4_dog_canter/traj_0014",
+        "kine2go_perturbed/ai4_dog_canter/traj_0017",
+        "kine2go_perturbed/ai4_dog_canter/traj_0019",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0000",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0001",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0002",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0007",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0008",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0009",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0011",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0012",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0017",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0019",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0003",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0004",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0007",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0018"
+      ],
+      "oob_takes": [
+        "MuJoCo/sim/google_barkour_vb_train_steady_collapse_06",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_00",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_02",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_04",
+        "MuJoCo/sim/google_barkour_vb_train_transitional_collapse_05",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_02",
+        "MuJoCo/sim/unitree_go1_train_steady_collapse_05",
+        "MuJoCo/sim/unitree_go2_train_transitional_collapse_03",
+        "kine2go_perturbed/ai4_dog_canter/traj_0002",
+        "kine2go_perturbed/ai4_dog_synth_circle_walk/traj_0015",
+        "kine2go_perturbed/ai4_dog_trot_00/traj_0000"
+      ],
+      "inbag_pairs": 646,
+      "oob_pairs": 3,
+      "train_corruptions": 54,
+      "best_oob_loss": 0.2308705598115921,
+      "epochs": [
+        {
+          "epoch": 1,
+          "loss": 1.8010607114652308,
+          "oob_loss": 0.5380591750144958
+        },
+        {
+          "epoch": 2,
+          "loss": 1.3301092429858883,
+          "oob_loss": 0.33050939440727234
+        },
+        {
+          "epoch": 3,
+          "loss": 1.4564802283194007,
+          "oob_loss": 0.6870121955871582
+        },
+        {
+          "epoch": 4,
+          "loss": 1.5201449743131312,
+          "oob_loss": 0.6862367987632751
+        },
+        {
+          "epoch": 5,
+          "loss": 1.5005690644427043,
+          "oob_loss": 0.663066029548645
+        },
+        {
+          "epoch": 6,
+          "loss": 1.1520488930911552,
+          "oob_loss": 0.26052117347717285
+        },
+        {
+          "epoch": 7,
+          "loss": 0.8824777385083641,
+          "oob_loss": 0.26481831073760986
+        },
+        {
+          "epoch": 8,
+          "loss": 0.8684807899521618,
+          "oob_loss": 0.24794359505176544
+        },
+        {
+          "epoch": 9,
+          "loss": 0.8185873729426686,
+          "oob_loss": 0.26012280583381653
+        },
+        {
+          "epoch": 10,
+          "loss": 0.7723924786579318,
+          "oob_loss": 0.2479598969221115
+        },
+        {
+          "epoch": 11,
+          "loss": 0.8150950306799354,
+          "oob_loss": 0.2308705598115921
+        },
+        {
+          "epoch": 12,
+          "loss": 0.7673595911119042,
+          "oob_loss": 0.27081313729286194
+        },
+        {
+          "epoch": 13,
+          "loss": 0.7527594973401326,
+          "oob_loss": 0.2432575672864914
+        },
+        {
+          "epoch": 14,
+          "loss": 0.7092144503826048,
+          "oob_loss": 0.23487798869609833
+        },
+        {
+          "epoch": 15,
+          "loss": 0.7119053703982655,
+          "oob_loss": 0.23560278117656708
+        },
+        {
+          "epoch": 16,
+          "loss": 0.7233643793478245,
+          "oob_loss": 0.2533210813999176
+        },
+        {
+          "epoch": 17,
+          "loss": 0.6933101037653481,
+          "oob_loss": 0.23362617194652557
+        }
+      ]
+    }
+  ],
+  "calibration": {
+    "steady": {
+      "T_k": 0.34479256259745583,
+      "q_k_min": 0.1868559000643779,
+      "m_cap_k": -0.5070418079394158,
+      "tau_k": 0.13232755064964294,
+      "calibration_pairs": 40,
+      "accepted_calib_clips": 8
+    },
+    "transitional": {
+      "T_k": 0.1721536680012257,
+      "q_k_min": 0.05243573252915729,
+      "m_cap_k": -0.4982654778329939,
+      "tau_k": 0.1963591456413269,
+      "calibration_pairs": 28,
+      "accepted_calib_clips": 7
+    }
+  },
+  "test": {
+    "pairs": 139,
+    "both_bad_excluded": 4,
+    "overall_three_class": {
+      "correct": 110,
+      "count": 135,
+      "accuracy": 0.8148148148148148
+    },
+    "binary": {
+      "correct": 101,
+      "count": 109,
+      "accuracy": 0.926605504587156
+    },
+    "unanimous_binary": {
+      "correct": 74,
+      "count": 77,
+      "accuracy": 0.961038961038961
+    },
+    "cross_embodiment": {
+      "correct": 0,
+      "count": 0,
+      "accuracy": null
+    },
+    "per_regime": {
+      "steady": {
+        "correct": 61,
+        "count": 62,
+        "accuracy": 0.9838709677419355
+      },
+      "transitional": {
+        "correct": 40,
+        "count": 47,
+        "accuracy": 0.851063829787234
+      }
+    },
+    "per_robot": {
+      "unitree_go2": {
+        "correct": 34,
+        "count": 34,
+        "accuracy": 1.0
+      },
+      "google_barkour_vb": {
+        "correct": 33,
+        "count": 39,
+        "accuracy": 0.8461538461538461
+      },
+      "unitree_go1": {
+        "correct": 34,
+        "count": 36,
+        "accuracy": 0.9444444444444444
+      }
+    },
+    "tie_count": 26,
+    "tie_probability_mae": 0.13131926895436863,
+    "tie_mean_probability": 0.532814540848445,
+    "before": {
+      "nll": 0.4599057336201514,
+      "bins": [
+        {
+          "count": 8,
+          "predicted": 0.1478916288433127,
+          "observed": 0.0
+        },
+        {
+          "count": 6,
+          "predicted": 0.2451932580112451,
+          "observed": 0.0
+        },
+        {
+          "count": 11,
+          "predicted": 0.35923377330069994,
+          "observed": 0.0
+        },
+        {
+          "count": 20,
+          "predicted": 0.4643369851904217,
+          "observed": 0.5
+        },
+        {
+          "count": 34,
+          "predicted": 0.5365061387526899,
+          "observed": 0.7352941176470589
+        },
+        {
+          "count": 19,
+          "predicted": 0.6454737541465304,
+          "observed": 0.8947368421052632
+        },
+        {
+          "count": 25,
+          "predicted": 0.7524296276444982,
+          "observed": 1.0
+        },
+        {
+          "count": 12,
+          "predicted": 0.8336535977263922,
+          "observed": 1.0
+        }
+      ],
+      "ece": 0.19999504052672998,
+      "binary_nll": 0.40255403308232074,
+      "binary_reliability": {
+        "bins": [
+          {
+            "count": 8,
+            "predicted": 0.1478916288433127,
+            "observed": 0.0
+          },
+          {
+            "count": 6,
+            "predicted": 0.2451932580112451,
+            "observed": 0.0
+          },
+          {
+            "count": 11,
+            "predicted": 0.35923377330069994,
+            "observed": 0.0
+          },
+          {
+            "count": 10,
+            "predicted": 0.4590542669698549,
+            "observed": 0.5
+          },
+          {
+            "count": 22,
+            "predicted": 0.547242411361552,
+            "observed": 0.8636363636363636
+          },
+          {
+            "count": 15,
+            "predicted": 0.6491112845068167,
+            "observed": 1.0
+          },
+          {
+            "count": 25,
+            "predicted": 0.7524296276444982,
+            "observed": 1.0
+          },
+          {
+            "count": 12,
+            "predicted": 0.8336535977263922,
+            "observed": 1.0
+          }
+        ],
+        "ece": 0.2516030755416291
+      }
+    },
+    "after": {
+      "nll": 0.3100350425582562,
+      "bins": [
+        {
+          "count": 19,
+          "predicted": 0.011706136185014057,
+          "observed": 0.0
+        },
+        {
+          "count": 6,
+          "predicted": 0.1602685446983225,
+          "observed": 0.25
+        },
+        {
+          "count": 10,
+          "predicted": 0.26696785819665253,
+          "observed": 0.2
+        },
+        {
+          "count": 2,
+          "predicted": 0.37160043837141044,
+          "observed": 0.5
+        },
+        {
+          "count": 8,
+          "predicted": 0.466527976338298,
+          "observed": 0.6875
+        },
+        {
+          "count": 19,
+          "predicted": 0.5453135189201578,
+          "observed": 0.631578947368421
+        },
+        {
+          "count": 2,
+          "predicted": 0.6400039816343079,
+          "observed": 0.75
+        },
+        {
+          "count": 13,
+          "predicted": 0.753689441599874,
+          "observed": 0.8846153846153846
+        },
+        {
+          "count": 12,
+          "predicted": 0.8527814691796854,
+          "observed": 0.875
+        },
+        {
+          "count": 44,
+          "predicted": 0.9762553514962188,
+          "observed": 0.9886363636363636
+        }
+      ],
+      "ece": 0.05798161892076165,
+      "binary_nll": 0.19437420511982323,
+      "binary_reliability": {
+        "bins": [
+          {
+            "count": 19,
+            "predicted": 0.011706136185014057,
+            "observed": 0.0
+          },
+          {
+            "count": 5,
+            "predicted": 0.16756949668038368,
+            "observed": 0.2
+          },
+          {
+            "count": 8,
+            "predicted": 0.26550229679044074,
+            "observed": 0.125
+          },
+          {
+            "count": 3,
+            "predicted": 0.47513671508574257,
+            "observed": 1.0
+          },
+          {
+            "count": 9,
+            "predicted": 0.5599937370307537,
+            "observed": 0.7777777777777778
+          },
+          {
+            "count": 1,
+            "predicted": 0.648482525382089,
+            "observed": 1.0
+          },
+          {
+            "count": 12,
+            "predicted": 0.754999935878269,
+            "observed": 0.9166666666666666
+          },
+          {
+            "count": 9,
+            "predicted": 0.8600317063587295,
+            "observed": 1.0
+          },
+          {
+            "count": 43,
+            "predicted": 0.9768625671087577,
+            "observed": 1.0
+          }
+        ],
+        "ece": 0.08797592845024219
+      }
+    }
+  },
+  "ood": {
+    "counts": {
+      "clean": 33,
+      "both_bad": 8,
+      "combined": 99,
+      "jitter": 33,
+      "skating": 33,
+      "tilt_collapse": 33
+    },
+    "auroc": {
+      "combined": {
+        "negative_margin": 1.0,
+        "std_e": 0.869605142332415,
+        "d_ood": 0.6496786042240588,
+        "support_distance": 0.5371900826446281
+      },
+      "jitter": {
+        "negative_margin": 1.0,
+        "std_e": 0.8962350780532599,
+        "d_ood": 0.6588613406795225,
+        "support_distance": 0.5188246097337006
+      },
+      "skating": {
+        "negative_margin": 1.0,
+        "std_e": 0.9302112029384757,
+        "d_ood": 0.662534435261708,
+        "support_distance": 0.5950413223140496
+      },
+      "tilt_collapse": {
+        "negative_margin": 1.0,
+        "std_e": 0.7823691460055097,
+        "d_ood": 0.6276400367309458,
+        "support_distance": 0.49770431588613406
+      }
+    },
+    "scores": {
+      "unitree_go2_test_steady_clean_00": {
+        "m_j": 1.1978153791204573,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9673628131019701,
+        "D_j": 0.0,
+        "std_e": 0.3580943715070322,
+        "support_distance": 0.01660919189453125,
+        "d_ood": 0.0,
+        "negative_margin": -1.1978153791204573
+      },
+      "unitree_go2_test_steady_clean_01": {
+        "m_j": 1.2618649071621453,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9728391529052457,
+        "D_j": 0.0,
+        "std_e": 0.35354943334518996,
+        "support_distance": 0.0057184696197509766,
+        "d_ood": 0.0,
+        "negative_margin": -1.2618649071621453
+      },
+      "unitree_go2_test_steady_clean_02": {
+        "m_j": 1.1794133743461865,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9658584016412667,
+        "D_j": 0.0,
+        "std_e": 0.44411272661101636,
+        "support_distance": 0.023685097694396973,
+        "d_ood": 0.0,
+        "negative_margin": -1.1794133743461865
+      },
+      "unitree_go2_test_steady_clean_03": {
+        "m_j": 1.124175775151811,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9606929373397879,
+        "D_j": 0.0,
+        "std_e": 0.35161323736448086,
+        "support_distance": 0.019959747791290283,
+        "d_ood": 0.0,
+        "negative_margin": -1.124175775151811
+      },
+      "unitree_go2_test_steady_clean_04": {
+        "m_j": 0.41705922117267374,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.767496074644896,
+        "D_j": 0.0,
+        "std_e": 0.4617817689255215,
+        "support_distance": 0.08412587642669678,
+        "d_ood": 0.0,
+        "negative_margin": -0.41705922117267374
+      },
+      "unitree_go2_test_steady_clean_05": {
+        "m_j": 1.1096141141301887,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9591757437314956,
+        "D_j": 0.0,
+        "std_e": 0.3373902751684041,
+        "support_distance": 0.024498283863067627,
+        "d_ood": 0.0,
+        "negative_margin": -1.1096141141301887
+      },
+      "unitree_go2_test_steady_clean_06": {
+        "m_j": -0.07125526009894072,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.4491501031896452,
+        "D_j": 0.0,
+        "std_e": 0.6820516443744521,
+        "support_distance": 0.11827856302261353,
+        "d_ood": 0.0,
+        "negative_margin": 0.07125526009894072
+      },
+      "unitree_go2_test_steady_perturbed_00": {
+        "m_j": 0.10522266587462245,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.5853468838730137,
+        "D_j": 0.017743116617202764,
+        "std_e": 0.6667623999729999,
+        "support_distance": 0.1500706672668457,
+        "d_ood": 0.017743116617202764,
+        "negative_margin": -0.10522266587462245
+      },
+      "unitree_go2_test_steady_perturbed_01": {
+        "m_j": -0.07346748102323947,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.4690484278765163,
+        "D_j": 0.030171996355056768,
+        "std_e": 0.7265377507893843,
+        "support_distance": 0.1624995470046997,
+        "d_ood": 0.030171996355056768,
+        "negative_margin": 0.07346748102323947
+      },
+      "unitree_go2_test_steady_perturbed_02": {
+        "m_j": -0.0372317472462932,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.5005716249011246,
+        "D_j": 0.03828824162483216,
+        "std_e": 0.701524986628518,
+        "support_distance": 0.1706157922744751,
+        "d_ood": 0.03828824162483216,
+        "negative_margin": 0.0372317472462932
+      },
+      "unitree_go2_test_steady_perturbed_03": {
+        "m_j": -0.08126478510684199,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.4753811437823829,
+        "D_j": 0.046698457002639776,
+        "std_e": 0.7096156341297041,
+        "support_distance": 0.17902600765228271,
+        "d_ood": 0.046698457002639776,
+        "negative_margin": 0.08126478510684199
+      },
+      "unitree_go2_test_steady_perturbed_04": {
+        "m_j": -0.023013442841075652,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.5110826024289855,
+        "D_j": 0.038976496458053594,
+        "std_e": 0.6996863112698649,
+        "support_distance": 0.17130404710769653,
+        "d_ood": 0.038976496458053594,
+        "negative_margin": 0.023013442841075652
+      },
+      "unitree_go2_test_steady_collapse_00": {
+        "m_j": -0.2453493926938001,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3435568441151456,
+        "D_j": 0.0,
+        "std_e": 0.5873799921277402,
+        "support_distance": 0.014300405979156494,
+        "d_ood": 0.0,
+        "negative_margin": 0.2453493926938001
+      },
+      "unitree_go2_test_steady_collapse_01": {
+        "m_j": -0.13182772610521695,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.41737454634781607,
+        "D_j": 0.0,
+        "std_e": 0.6412429949579954,
+        "support_distance": 0.00801241397857666,
+        "d_ood": 0.0,
+        "negative_margin": 0.13182772610521695
+      },
+      "unitree_go2_test_steady_collapse_02": {
+        "m_j": -0.2870757458312886,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3167957680504933,
+        "D_j": 0.0,
+        "std_e": 0.5683356307517403,
+        "support_distance": 0.02298969030380249,
+        "d_ood": 0.0,
+        "negative_margin": 0.2870757458312886
+      },
+      "unitree_go2_test_transitional_clean_00": {
+        "m_j": 0.39024923641168896,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.8888738557136743,
+        "D_j": 0.0,
+        "std_e": 0.31099511736105445,
+        "support_distance": 0.12091290950775146,
+        "d_ood": 0.0,
+        "negative_margin": -0.39024923641168896
+      },
+      "unitree_go2_test_transitional_clean_01": {
+        "m_j": 0.5817066240617167,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9556510508987244,
+        "D_j": 0.0,
+        "std_e": 0.46225446630214934,
+        "support_distance": 0.05033999681472778,
+        "d_ood": 0.0,
+        "negative_margin": -0.5817066240617167
+      },
+      "unitree_go2_test_transitional_clean_02": {
+        "m_j": 0.1193118716644768,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.6617507717414622,
+        "D_j": 0.0,
+        "std_e": 0.4239752920814598,
+        "support_distance": 0.17543303966522217,
+        "d_ood": 0.0,
+        "negative_margin": -0.1193118716644768
+      },
+      "unitree_go2_test_transitional_clean_03": {
+        "m_j": 0.5238797384338214,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9398903375250787,
+        "D_j": 0.0,
+        "std_e": 0.3984406774579072,
+        "support_distance": 0.09744781255722046,
+        "d_ood": 0.0,
+        "negative_margin": -0.5238797384338214
+      },
+      "unitree_go2_test_transitional_perturbed_00": {
+        "m_j": 0.41009228758850436,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9148422258453636,
+        "D_j": 0.037003767490386974,
+        "std_e": 0.5283545456060766,
+        "support_distance": 0.23336291313171387,
+        "d_ood": 0.037003767490386974,
+        "negative_margin": -0.41009228758850436
+      },
+      "unitree_go2_test_transitional_perturbed_01": {
+        "m_j": 0.524216886755566,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9444587651446419,
+        "D_j": 0.0,
+        "std_e": 0.4766638733754712,
+        "support_distance": 0.1601659655570984,
+        "d_ood": 0.0,
+        "negative_margin": -0.524216886755566
+      },
+      "unitree_go2_test_transitional_perturbed_02": {
+        "m_j": 0.15032485525559477,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.698981905119727,
+        "D_j": 0.0,
+        "std_e": 0.48333517559911815,
+        "support_distance": 0.17404323816299438,
+        "d_ood": 0.0,
+        "negative_margin": -0.15032485525559477
+      },
+      "unitree_go2_test_transitional_collapse_00": {
+        "m_j": -0.5129008398708934,
+        "m_capped": -0.5129008398708934,
+        "q_lcb": 0.13585694644997598,
+        "D_j": 0.07185466289520265,
+        "std_e": 0.6258842397121701,
+        "support_distance": 0.26821380853652954,
+        "d_ood": 0.07185466289520265,
+        "negative_margin": 0.5129008398708934
+      },
+      "unitree_go2_test_transitional_collapse_01": {
+        "m_j": -0.5071900808765221,
+        "m_capped": -0.5071900808765221,
+        "q_lcb": 0.1396246259962806,
+        "D_j": 0.06400574445724488,
+        "std_e": 0.680145049590037,
+        "support_distance": 0.2603648900985718,
+        "d_ood": 0.06400574445724488,
+        "negative_margin": 0.5071900808765221
+      },
+      "google_barkour_vb_test_steady_clean_00": {
+        "m_j": 1.172119923381373,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9579235708087053,
+        "D_j": 0.0,
+        "std_e": 0.5588750631301275,
+        "support_distance": 0.0008245706558227539,
+        "d_ood": 0.0,
+        "negative_margin": -1.172119923381373
+      },
+      "google_barkour_vb_test_steady_clean_01": {
+        "m_j": 1.2174834572094315,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9641760581454796,
+        "D_j": 0.0,
+        "std_e": 0.5218263743716947,
+        "support_distance": 0.0006549358367919922,
+        "d_ood": 0.0,
+        "negative_margin": -1.2174834572094315
+      },
+      "google_barkour_vb_test_steady_clean_02": {
+        "m_j": 1.167709500175921,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.957172222407689,
+        "D_j": 0.0,
+        "std_e": 0.5735885306403218,
+        "support_distance": 0.0007631778717041016,
+        "d_ood": 0.0,
+        "negative_margin": -1.167709500175921
+      },
+      "google_barkour_vb_test_steady_clean_03": {
+        "m_j": 1.2089986253908263,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9634629483132483,
+        "D_j": 0.0,
+        "std_e": 0.5369452443932622,
+        "support_distance": 0.002753615379333496,
+        "d_ood": 0.0,
+        "negative_margin": -1.2089986253908263
+      },
+      "google_barkour_vb_test_steady_clean_04": {
+        "m_j": 0.21551953610101124,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.6578957613742986,
+        "D_j": 0.02186406254768372,
+        "std_e": 0.6992912740784845,
+        "support_distance": 0.15419161319732666,
+        "d_ood": 0.02186406254768372,
+        "negative_margin": -0.21551953610101124
+      },
+      "google_barkour_vb_test_steady_clean_05": {
+        "m_j": 1.145441917780165,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9567471261447394,
+        "D_j": 0.0,
+        "std_e": 0.5148310465011372,
+        "support_distance": 0.0019516944885253906,
+        "d_ood": 0.0,
+        "negative_margin": -1.145441917780165
+      },
+      "google_barkour_vb_test_steady_clean_06": {
+        "m_j": 0.6817684589673365,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.8624844287238379,
+        "D_j": 0.0,
+        "std_e": 0.8015065713695722,
+        "support_distance": 0.1276838779449463,
+        "d_ood": 0.0,
+        "negative_margin": -0.6817684589673365
+      },
+      "google_barkour_vb_test_steady_perturbed_00": {
+        "m_j": 1.1790563496325583,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9578193372826762,
+        "D_j": 0.0,
+        "std_e": 0.6060754398309317,
+        "support_distance": 0.007942795753479004,
+        "d_ood": 0.0,
+        "negative_margin": -1.1790563496325583
+      },
+      "google_barkour_vb_test_steady_perturbed_01": {
+        "m_j": 1.2558918522863818,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9650743246923151,
+        "D_j": 0.0,
+        "std_e": 0.5982886377238245,
+        "support_distance": 0.0012309551239013672,
+        "d_ood": 0.0,
+        "negative_margin": -1.2558918522863818
+      },
+      "google_barkour_vb_test_steady_perturbed_02": {
+        "m_j": 0.971136570551689,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9301152194843193,
+        "D_j": 0.0,
+        "std_e": 0.6140175675051508,
+        "support_distance": 0.032482922077178955,
+        "d_ood": 0.0,
+        "negative_margin": -0.971136570551689
+      },
+      "google_barkour_vb_test_steady_perturbed_03": {
+        "m_j": 1.038973463882494,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9428623748759178,
+        "D_j": 0.0,
+        "std_e": 0.5708990136122369,
+        "support_distance": 0.022259294986724854,
+        "d_ood": 0.0,
+        "negative_margin": -1.038973463882494
+      },
+      "google_barkour_vb_test_steady_perturbed_04": {
+        "m_j": 1.1125673208802616,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9512285416803646,
+        "D_j": 0.0,
+        "std_e": 0.5876166758440753,
+        "support_distance": 0.020571231842041016,
+        "d_ood": 0.0,
+        "negative_margin": -1.1125673208802616
+      },
+      "google_barkour_vb_test_steady_collapse_00": {
+        "m_j": -0.5660752675811972,
+        "m_capped": -0.5660752675811972,
+        "q_lcb": 0.19702676991334941,
+        "D_j": 0.0,
+        "std_e": 0.6942629461857276,
+        "support_distance": 0.014362454414367676,
+        "d_ood": 0.0,
+        "negative_margin": 0.5660752675811972
+      },
+      "google_barkour_vb_test_steady_collapse_01": {
+        "m_j": -0.3089681551503627,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3205701357900716,
+        "D_j": 0.02695960402488709,
+        "std_e": 0.604535943506402,
+        "support_distance": 0.15928715467453003,
+        "d_ood": 0.02695960402488709,
+        "negative_margin": 0.3089681551503627
+      },
+      "google_barkour_vb_test_steady_collapse_02": {
+        "m_j": -0.45509346172741855,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.24357952401712446,
+        "D_j": 0.0,
+        "std_e": 0.7012453150651058,
+        "support_distance": 0.02411550283432007,
+        "d_ood": 0.0,
+        "negative_margin": 0.45509346172741855
+      },
+      "google_barkour_vb_test_transitional_clean_00": {
+        "m_j": 0.8371653269463716,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9854664014067298,
+        "D_j": 0.0,
+        "std_e": 0.5021586688905085,
+        "support_distance": 0.0716404914855957,
+        "d_ood": 0.0,
+        "negative_margin": -0.8371653269463716
+      },
+      "google_barkour_vb_test_transitional_clean_01": {
+        "m_j": 1.1011602982873139,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9958822184646813,
+        "D_j": 0.0,
+        "std_e": 0.607487209921543,
+        "support_distance": 0.003816962242126465,
+        "d_ood": 0.0,
+        "negative_margin": -1.1011602982873139
+      },
+      "google_barkour_vb_test_transitional_clean_02": {
+        "m_j": 0.9367266482158162,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9911102398423016,
+        "D_j": 0.0,
+        "std_e": 0.5510160392843547,
+        "support_distance": 0.04270470142364502,
+        "d_ood": 0.0,
+        "negative_margin": -0.9367266482158162
+      },
+      "google_barkour_vb_test_transitional_clean_03": {
+        "m_j": 0.5581117748433612,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9426799495601831,
+        "D_j": 0.0,
+        "std_e": 0.44326866613363286,
+        "support_distance": 0.15501880645751953,
+        "d_ood": 0.0,
+        "negative_margin": -0.5581117748433612
+      },
+      "google_barkour_vb_test_transitional_perturbed_00": {
+        "m_j": 1.143538470842946,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9960081430866548,
+        "D_j": 0.0,
+        "std_e": 0.6629965578479198,
+        "support_distance": 0.004807114601135254,
+        "d_ood": 0.0,
+        "negative_margin": -1.143538470842946
+      },
+      "google_barkour_vb_test_transitional_perturbed_01": {
+        "m_j": 1.0774407564402735,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9944530032794957,
+        "D_j": 0.0,
+        "std_e": 0.6804033236582211,
+        "support_distance": 0.005372524261474609,
+        "d_ood": 0.0,
+        "negative_margin": -1.0774407564402735
+      },
+      "google_barkour_vb_test_transitional_perturbed_02": {
+        "m_j": 1.0833008875561136,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9951459713287883,
+        "D_j": 0.0,
+        "std_e": 0.6253765781368305,
+        "support_distance": 0.005610406398773193,
+        "d_ood": 0.0,
+        "negative_margin": -1.0833008875561136
+      },
+      "google_barkour_vb_test_transitional_collapse_00": {
+        "m_j": -0.6914033788222769,
+        "m_capped": -0.6914033788222769,
+        "q_lcb": 0.09996131026049182,
+        "D_j": 0.058050405979156505,
+        "std_e": 0.7958966102931354,
+        "support_distance": 0.2544095516204834,
+        "d_ood": 0.058050405979156505,
+        "negative_margin": 0.6914033788222769
+      },
+      "google_barkour_vb_test_transitional_collapse_01": {
+        "m_j": -0.20189046550699788,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.29384278825609683,
+        "D_j": 0.0,
+        "std_e": 0.4794129839492355,
+        "support_distance": 0.18236297369003296,
+        "d_ood": 0.0,
+        "negative_margin": 0.20189046550699788
+      },
+      "unitree_go1_test_steady_clean_00": {
+        "m_j": 1.0750511987636127,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.953284379351775,
+        "D_j": 0.0,
+        "std_e": 0.5858679484611934,
+        "support_distance": 0.02753150463104248,
+        "d_ood": 0.0,
+        "negative_margin": -1.0750511987636127
+      },
+      "unitree_go1_test_steady_clean_01": {
+        "m_j": 0.792188429881393,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9016732114378906,
+        "D_j": 0.0,
+        "std_e": 0.6743860058299205,
+        "support_distance": 0.05665862560272217,
+        "d_ood": 0.0,
+        "negative_margin": -0.792188429881393
+      },
+      "unitree_go1_test_steady_clean_02": {
+        "m_j": 0.8720851864152331,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9206813980528277,
+        "D_j": 0.0,
+        "std_e": 0.656181802807106,
+        "support_distance": 0.08729028701782227,
+        "d_ood": 0.0,
+        "negative_margin": -0.8720851864152331
+      },
+      "unitree_go1_test_steady_clean_03": {
+        "m_j": 0.933976628287184,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.9320276656583965,
+        "D_j": 0.0,
+        "std_e": 0.6336978239774541,
+        "support_distance": 0.030723869800567627,
+        "d_ood": 0.0,
+        "negative_margin": -0.933976628287184
+      },
+      "unitree_go1_test_steady_clean_04": {
+        "m_j": 0.3401246322655876,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.7251786654003464,
+        "D_j": 0.0,
+        "std_e": 0.5704773466400727,
+        "support_distance": 0.09564590454101562,
+        "d_ood": 0.0,
+        "negative_margin": -0.3401246322655876
+      },
+      "unitree_go1_test_steady_clean_05": {
+        "m_j": 0.17594892581971314,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.6228142720377855,
+        "D_j": 0.0,
+        "std_e": 0.5542844412491147,
+        "support_distance": 0.097525954246521,
+        "d_ood": 0.0,
+        "negative_margin": -0.17594892581971314
+      },
+      "unitree_go1_test_steady_clean_06": {
+        "m_j": 0.5800679776035518,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.852859504125651,
+        "D_j": 0.03999812006950379,
+        "std_e": 0.6548061581135036,
+        "support_distance": 0.17232567071914673,
+        "d_ood": 0.03999812006950379,
+        "negative_margin": -0.5800679776035518
+      },
+      "unitree_go1_test_steady_perturbed_00": {
+        "m_j": -0.15750545712613961,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.41233649585163706,
+        "D_j": 0.03359729647636414,
+        "std_e": 0.6915362258293909,
+        "support_distance": 0.16592484712600708,
+        "d_ood": 0.03359729647636414,
+        "negative_margin": 0.15750545712613961
+      },
+      "unitree_go1_test_steady_perturbed_01": {
+        "m_j": 0.09781969981213195,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.5697118230915791,
+        "D_j": 0.0,
+        "std_e": 0.6244464068431316,
+        "support_distance": 0.09689557552337646,
+        "d_ood": 0.0,
+        "negative_margin": -0.09781969981213195
+      },
+      "unitree_go1_test_steady_perturbed_02": {
+        "m_j": -0.21512019325373002,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.36124908625240665,
+        "D_j": 0.014767771959304815,
+        "std_e": 0.7002184576644047,
+        "support_distance": 0.14709532260894775,
+        "d_ood": 0.014767771959304815,
+        "negative_margin": 0.21512019325373002
+      },
+      "unitree_go1_test_steady_perturbed_03": {
+        "m_j": -0.12025031126667426,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.4439479362613558,
+        "D_j": 0.04149336218833924,
+        "std_e": 0.6924024773120795,
+        "support_distance": 0.17382091283798218,
+        "d_ood": 0.04149336218833924,
+        "negative_margin": 0.12025031126667426
+      },
+      "unitree_go1_test_steady_perturbed_04": {
+        "m_j": -0.22107837724933127,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3606622692349115,
+        "D_j": 0.02020151019096375,
+        "std_e": 0.7100352893337997,
+        "support_distance": 0.1525290608406067,
+        "d_ood": 0.02020151019096375,
+        "negative_margin": 0.22107837724933127
+      },
+      "unitree_go1_test_steady_collapse_00": {
+        "m_j": -0.3354642019792296,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.29071468338904055,
+        "D_j": 0.0,
+        "std_e": 0.657937815842643,
+        "support_distance": 0.018284380435943604,
+        "d_ood": 0.0,
+        "negative_margin": 0.3354642019792296
+      },
+      "unitree_go1_test_steady_collapse_01": {
+        "m_j": -0.3013769169620408,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3102359705114836,
+        "D_j": 0.0,
+        "std_e": 0.7206452728610063,
+        "support_distance": 0.0045951008796691895,
+        "d_ood": 0.0,
+        "negative_margin": 0.3013769169620408
+      },
+      "unitree_go1_test_steady_collapse_02": {
+        "m_j": -0.40897569582006893,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.24822070226169565,
+        "D_j": 0.0,
+        "std_e": 0.5043285683660823,
+        "support_distance": 0.007292568683624268,
+        "d_ood": 0.0,
+        "negative_margin": 0.40897569582006893
+      },
+      "unitree_go1_test_transitional_clean_00": {
+        "m_j": 0.25184610441738614,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.7892856174283743,
+        "D_j": 0.0,
+        "std_e": 0.3514769050241813,
+        "support_distance": 0.1689833402633667,
+        "d_ood": 0.0,
+        "negative_margin": -0.25184610441738614
+      },
+      "unitree_go1_test_transitional_clean_01": {
+        "m_j": 0.1976218815869574,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.7387500561091255,
+        "D_j": 0.0,
+        "std_e": 0.4596852315442774,
+        "support_distance": 0.12028872966766357,
+        "d_ood": 0.0,
+        "negative_margin": -0.1976218815869574
+      },
+      "unitree_go1_test_transitional_clean_02": {
+        "m_j": 0.10483739223279276,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.6431352883587801,
+        "D_j": 0.0,
+        "std_e": 0.391205097344659,
+        "support_distance": 0.16054916381835938,
+        "d_ood": 0.0,
+        "negative_margin": -0.10483739223279276
+      },
+      "unitree_go1_test_transitional_clean_03": {
+        "m_j": 0.5605324897492177,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9506097920538878,
+        "D_j": 0.0,
+        "std_e": 0.33154751291022483,
+        "support_distance": 0.13044357299804688,
+        "d_ood": 0.0,
+        "negative_margin": -0.5605324897492177
+      },
+      "unitree_go1_test_transitional_perturbed_00": {
+        "m_j": 0.15079992789458108,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.6993361795697844,
+        "D_j": 0.0,
+        "std_e": 0.3657998643317584,
+        "support_distance": 0.14224249124526978,
+        "d_ood": 0.0,
+        "negative_margin": -0.15079992789458108
+      },
+      "unitree_go1_test_transitional_perturbed_01": {
+        "m_j": 0.2642045299053951,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.8463490356369742,
+        "D_j": 0.04375411272048951,
+        "std_e": 0.32327209615620783,
+        "support_distance": 0.2401132583618164,
+        "d_ood": 0.04375411272048951,
+        "negative_margin": -0.2642045299053951
+      },
+      "unitree_go1_test_transitional_perturbed_02": {
+        "m_j": 0.3753675222858769,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.9002782484166851,
+        "D_j": 0.02389807701110841,
+        "std_e": 0.3493984063636096,
+        "support_distance": 0.2202572226524353,
+        "d_ood": 0.02389807701110841,
+        "negative_margin": -0.3753675222858769
+      },
+      "unitree_go1_test_transitional_collapse_00": {
+        "m_j": -0.5870920956394057,
+        "m_capped": -0.5870920956394057,
+        "q_lcb": 0.07580759293338567,
+        "D_j": 0.012389671802520763,
+        "std_e": 0.7564790072399923,
+        "support_distance": 0.20874881744384766,
+        "d_ood": 0.012389671802520763,
+        "negative_margin": 0.5870920956394057
+      },
+      "unitree_go1_test_transitional_collapse_01": {
+        "m_j": -0.44298351834529753,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.15106249394280424,
+        "D_j": 0.0002699613571167103,
+        "std_e": 0.6732545542895639,
+        "support_distance": 0.1966291069984436,
+        "d_ood": 0.0002699613571167103,
+        "negative_margin": 0.44298351834529753
+      },
+      "unitree_go2_test_steady_clean_00#jitter": {
+        "m_j": -0.25606917913106075,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3381827789057694,
+        "D_j": 0.0,
+        "std_e": 0.6396777151686712,
+        "support_distance": 0.010507643222808838,
+        "d_ood": 0.0,
+        "negative_margin": 0.25606917913106075
+      },
+      "unitree_go2_test_steady_clean_00#skating": {
+        "m_j": -0.5677244714889214,
+        "m_capped": -0.5677244714889214,
+        "q_lcb": 0.17598954780227458,
+        "D_j": 0.010866352262103335,
+        "std_e": 0.8331272093064761,
+        "support_distance": 0.02721095085144043,
+        "d_ood": 0.0,
+        "negative_margin": 0.5677244714889214
+      },
+      "unitree_go2_test_steady_clean_00#tilt_collapse": {
+        "m_j": -0.6090194113999344,
+        "m_capped": -0.6090194113999344,
+        "q_lcb": 0.15902146026395297,
+        "D_j": 0.027834439800424937,
+        "std_e": 0.559921994326931,
+        "support_distance": 0.010106384754180908,
+        "d_ood": 0.0,
+        "negative_margin": 0.6090194113999344
+      },
+      "unitree_go2_test_steady_clean_01#jitter": {
+        "m_j": -0.23861296366382245,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3502235254862593,
+        "D_j": 0.0,
+        "std_e": 0.6544207839903158,
+        "support_distance": 0.017777562141418457,
+        "d_ood": 0.0,
+        "negative_margin": 0.23861296366382245
+      },
+      "unitree_go2_test_steady_clean_01#skating": {
+        "m_j": -0.6447963068366008,
+        "m_capped": -0.6447963068366008,
+        "q_lcb": 0.1444765932089517,
+        "D_j": 0.04237930685542621,
+        "std_e": 0.6909125551145989,
+        "support_distance": 0.03416520357131958,
+        "d_ood": 0.0,
+        "negative_margin": 0.6447963068366008
+      },
+      "unitree_go2_test_steady_clean_01#tilt_collapse": {
+        "m_j": -0.312806130086345,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.30316228915136106,
+        "D_j": 0.0,
+        "std_e": 0.6918017678496691,
+        "support_distance": 0.011997699737548828,
+        "d_ood": 0.0,
+        "negative_margin": 0.312806130086345
+      },
+      "unitree_go2_test_steady_clean_02#jitter": {
+        "m_j": -0.22627316879989742,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.35729142407369946,
+        "D_j": 0.0,
+        "std_e": 0.651736221977766,
+        "support_distance": 0.011702239513397217,
+        "d_ood": 0.0,
+        "negative_margin": 0.22627316879989742
+      },
+      "unitree_go2_test_steady_clean_02#skating": {
+        "m_j": -0.49382227394218164,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.20798077379185145,
+        "D_j": 0.0,
+        "std_e": 0.8260567420472713,
+        "support_distance": 0.023913979530334473,
+        "d_ood": 0.0,
+        "negative_margin": 0.49382227394218164
+      },
+      "unitree_go2_test_steady_clean_02#tilt_collapse": {
+        "m_j": -0.5331062435871251,
+        "m_capped": -0.5331062435871251,
+        "q_lcb": 0.18915108817418602,
+        "D_j": 0.0,
+        "std_e": 0.5295600060863463,
+        "support_distance": 0.007666110992431641,
+        "d_ood": 0.0,
+        "negative_margin": 0.5331062435871251
+      },
+      "unitree_go2_test_steady_clean_03#jitter": {
+        "m_j": -0.2526430780656537,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.33992843670867456,
+        "D_j": 0.0,
+        "std_e": 0.5996306193811648,
+        "support_distance": 0.022370219230651855,
+        "d_ood": 0.0,
+        "negative_margin": 0.2526430780656537
+      },
+      "unitree_go2_test_steady_clean_03#skating": {
+        "m_j": -0.5869775573538925,
+        "m_capped": -0.5869775573538925,
+        "q_lcb": 0.16537725818414575,
+        "D_j": 0.021478641880232158,
+        "std_e": 0.7310000940235415,
+        "support_distance": 0.0271185040473938,
+        "d_ood": 0.0,
+        "negative_margin": 0.5869775573538925
+      },
+      "unitree_go2_test_steady_clean_03#tilt_collapse": {
+        "m_j": -0.35321642164899886,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.2795809439347107,
+        "D_j": 0.0,
+        "std_e": 0.6354106646380956,
+        "support_distance": 0.01193457841873169,
+        "d_ood": 0.0,
+        "negative_margin": 0.35321642164899886
+      },
+      "unitree_go2_test_steady_clean_04#jitter": {
+        "m_j": -0.20772577682388618,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3683477004062659,
+        "D_j": 0.0,
+        "std_e": 0.6436718724645742,
+        "support_distance": 0.007653594017028809,
+        "d_ood": 0.0,
+        "negative_margin": 0.20772577682388618
+      },
+      "unitree_go2_test_steady_clean_04#skating": {
+        "m_j": -0.46718619043373194,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.2202083816771774,
+        "D_j": 0.0,
+        "std_e": 0.7840544559114788,
+        "support_distance": 0.029640674591064453,
+        "d_ood": 0.0,
+        "negative_margin": 0.46718619043373194
+      },
+      "unitree_go2_test_steady_clean_04#tilt_collapse": {
+        "m_j": -0.493716167114552,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.20815579876502457,
+        "D_j": 0.0,
+        "std_e": 0.5597431624147959,
+        "support_distance": 0.014124929904937744,
+        "d_ood": 0.0,
+        "negative_margin": 0.493716167114552
+      },
+      "unitree_go2_test_steady_clean_05#jitter": {
+        "m_j": -0.24414625581804064,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.34596023501621803,
+        "D_j": 0.0,
+        "std_e": 0.6124618891079231,
+        "support_distance": 0.015219569206237793,
+        "d_ood": 0.0,
+        "negative_margin": 0.24414625581804064
+      },
+      "unitree_go2_test_steady_clean_05#skating": {
+        "m_j": -0.6450904649761566,
+        "m_capped": -0.6450904649761566,
+        "q_lcb": 0.14403734331394566,
+        "D_j": 0.04281855675043225,
+        "std_e": 0.7568570688631675,
+        "support_distance": 0.029532909393310547,
+        "d_ood": 0.0,
+        "negative_margin": 0.6450904649761566
+      },
+      "unitree_go2_test_steady_clean_05#tilt_collapse": {
+        "m_j": -0.33318670686851576,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.2918710782994753,
+        "D_j": 0.0,
+        "std_e": 0.6730499099387477,
+        "support_distance": 0.014600217342376709,
+        "d_ood": 0.0,
+        "negative_margin": 0.33318670686851576
+      },
+      "unitree_go2_test_steady_clean_06#jitter": {
+        "m_j": -0.20284584254034357,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3708787393264994,
+        "D_j": 0.0,
+        "std_e": 0.607864247764646,
+        "support_distance": 0.0071544647216796875,
+        "d_ood": 0.0,
+        "negative_margin": 0.20284584254034357
+      },
+      "unitree_go2_test_steady_clean_06#skating": {
+        "m_j": -0.6358817173681541,
+        "m_capped": -0.6358817173681541,
+        "q_lcb": 0.1460659738212904,
+        "D_j": 0.0407899262430875,
+        "std_e": 0.7426590218623913,
+        "support_distance": 0.03219634294509888,
+        "d_ood": 0.0,
+        "negative_margin": 0.6358817173681541
+      },
+      "unitree_go2_test_steady_clean_06#tilt_collapse": {
+        "m_j": -0.26954266367920793,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3297097411474155,
+        "D_j": 0.0,
+        "std_e": 0.6974435304138998,
+        "support_distance": 0.028855323791503906,
+        "d_ood": 0.0,
+        "negative_margin": 0.26954266367920793
+      },
+      "unitree_go2_test_transitional_clean_00#jitter": {
+        "m_j": -0.43912484835389576,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.16690941870541154,
+        "D_j": 0.044496190547943126,
+        "std_e": 0.64589816768204,
+        "support_distance": 0.24085533618927002,
+        "d_ood": 0.044496190547943126,
+        "negative_margin": 0.43912484835389576
+      },
+      "unitree_go2_test_transitional_clean_00#skating": {
+        "m_j": -0.7556489538595934,
+        "m_capped": -0.7556489538595934,
+        "q_lcb": 0.05920556227594828,
+        "D_j": 0.10133196115493776,
+        "std_e": 0.7804741018720399,
+        "support_distance": 0.29769110679626465,
+        "d_ood": 0.10133196115493776,
+        "negative_margin": 0.7556489538595934
+      },
+      "unitree_go2_test_transitional_clean_00#tilt_collapse": {
+        "m_j": -0.7125130573863434,
+        "m_capped": -0.7125130573863434,
+        "q_lcb": 0.051702039337117894,
+        "D_j": 0.05994495923284141,
+        "std_e": 0.6221380196575006,
+        "support_distance": 0.2555704116821289,
+        "d_ood": 0.05921126604080201,
+        "negative_margin": 0.7125130573863434
+      },
+      "unitree_go2_test_transitional_clean_01#jitter": {
+        "m_j": -0.47815380650003214,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.14487419736136423,
+        "D_j": 0.04311234951019288,
+        "std_e": 0.705580724378207,
+        "support_distance": 0.23947149515151978,
+        "d_ood": 0.04311234951019288,
+        "negative_margin": 0.47815380650003214
+      },
+      "unitree_go2_test_transitional_clean_01#skating": {
+        "m_j": -0.9621851927399476,
+        "m_capped": -0.9621851927399476,
+        "q_lcb": 0.01843642471152121,
+        "D_j": 0.15752446240824278,
+        "std_e": 0.6657986180066632,
+        "support_distance": 0.3198843002319336,
+        "d_ood": 0.1235251545906067,
+        "negative_margin": 0.9621851927399476
+      },
+      "unitree_go2_test_transitional_clean_01#tilt_collapse": {
+        "m_j": -0.5799843070302797,
+        "m_capped": -0.5799843070302797,
+        "q_lcb": 0.10868682876060852,
+        "D_j": 0.08267475366592408,
+        "std_e": 0.631593160816172,
+        "support_distance": 0.279033899307251,
+        "d_ood": 0.08267475366592408,
+        "negative_margin": 0.5799843070302797
+      },
+      "unitree_go2_test_transitional_clean_02#jitter": {
+        "m_j": -0.46497288216932564,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.1447209515077155,
+        "D_j": 0.027785372734069835,
+        "std_e": 0.6400985685101745,
+        "support_distance": 0.22414451837539673,
+        "d_ood": 0.027785372734069835,
+        "negative_margin": 0.46497288216932564
+      },
+      "unitree_go2_test_transitional_clean_02#skating": {
+        "m_j": -0.8837274575775773,
+        "m_capped": -0.8837274575775773,
+        "q_lcb": 0.0334466302227406,
+        "D_j": 0.13985952562337228,
+        "std_e": 0.8685641965719807,
+        "support_distance": 0.31722956895828247,
+        "d_ood": 0.12087042331695558,
+        "negative_margin": 0.8837274575775773
+      },
+      "unitree_go2_test_transitional_clean_02#tilt_collapse": {
+        "m_j": -0.7777406177485411,
+        "m_capped": -0.7777406177485411,
+        "q_lcb": 0.04839587926894054,
+        "D_j": 0.10573146884172921,
+        "std_e": 0.6316130200099791,
+        "support_distance": 0.29805076122283936,
+        "d_ood": 0.10169161558151246,
+        "negative_margin": 0.7777406177485411
+      },
+      "unitree_go2_test_transitional_clean_03#jitter": {
+        "m_j": -0.45013375433333835,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.1654788604585643,
+        "D_j": 0.04967172145843507,
+        "std_e": 0.6566924669237956,
+        "support_distance": 0.24603086709976196,
+        "d_ood": 0.04967172145843507,
+        "negative_margin": 0.45013375433333835
+      },
+      "unitree_go2_test_transitional_clean_03#skating": {
+        "m_j": -0.6560146515766392,
+        "m_capped": -0.6560146515766392,
+        "q_lcb": 0.08771052277038656,
+        "D_j": 0.09014333486557008,
+        "std_e": 0.7367891185532417,
+        "support_distance": 0.286502480506897,
+        "d_ood": 0.09014333486557008,
+        "negative_margin": 0.6560146515766392
+      },
+      "unitree_go2_test_transitional_clean_03#tilt_collapse": {
+        "m_j": -0.6444086641490587,
+        "m_capped": -0.6444086641490587,
+        "q_lcb": 0.05651538835920597,
+        "D_j": 0.01905871629714967,
+        "std_e": 0.5953110891204656,
+        "support_distance": 0.21541786193847656,
+        "d_ood": 0.01905871629714967,
+        "negative_margin": 0.6444086641490587
+      },
+      "google_barkour_vb_test_steady_clean_00#jitter": {
+        "m_j": -0.625646193597083,
+        "m_capped": -0.625646193597083,
+        "q_lcb": 0.17754847896963988,
+        "D_j": 0.009307421094738033,
+        "std_e": 0.8666032571502231,
+        "support_distance": 0.030961453914642334,
+        "d_ood": 0.0,
+        "negative_margin": 0.625646193597083
+      },
+      "google_barkour_vb_test_steady_clean_00#skating": {
+        "m_j": -0.4928776225134592,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.20875638346451994,
+        "D_j": 0.0,
+        "std_e": 0.668745400500378,
+        "support_distance": 0.027825117111206055,
+        "d_ood": 0.0,
+        "negative_margin": 0.4928776225134592
+      },
+      "google_barkour_vb_test_steady_clean_00#tilt_collapse": {
+        "m_j": -0.5617369834074529,
+        "m_capped": -0.5617369834074529,
+        "q_lcb": 0.17486337710878883,
+        "D_j": 0.011992522955589086,
+        "std_e": 0.5195931731300522,
+        "support_distance": 0.004452645778656006,
+        "d_ood": 0.0,
+        "negative_margin": 0.5617369834074529
+      },
+      "google_barkour_vb_test_steady_clean_01#jitter": {
+        "m_j": -0.5154823566157719,
+        "m_capped": -0.5154823566157719,
+        "q_lcb": 0.21943317503786267,
+        "D_j": 0.0,
+        "std_e": 0.7833080489219985,
+        "support_distance": 0.030514419078826904,
+        "d_ood": 0.0,
+        "negative_margin": 0.5154823566157719
+      },
+      "google_barkour_vb_test_steady_clean_01#skating": {
+        "m_j": -0.5852981928398144,
+        "m_capped": -0.5852981928398144,
+        "q_lcb": 0.16519418085666004,
+        "D_j": 0.021661719207717867,
+        "std_e": 0.6171673714158308,
+        "support_distance": 0.030649006366729736,
+        "d_ood": 0.0,
+        "negative_margin": 0.5852981928398144
+      },
+      "google_barkour_vb_test_steady_clean_01#tilt_collapse": {
+        "m_j": -0.49894093182221,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.21726330124449214,
+        "D_j": 0.0,
+        "std_e": 0.6805365256997503,
+        "support_distance": 0.017412006855010986,
+        "d_ood": 0.0,
+        "negative_margin": 0.49894093182221
+      },
+      "google_barkour_vb_test_steady_clean_02#jitter": {
+        "m_j": -0.6398415088611628,
+        "m_capped": -0.6398415088611628,
+        "q_lcb": 0.17283150283969936,
+        "D_j": 0.014024397224678548,
+        "std_e": 0.8935957913185335,
+        "support_distance": 0.025887668132781982,
+        "d_ood": 0.0,
+        "negative_margin": 0.6398415088611628
+      },
+      "google_barkour_vb_test_steady_clean_02#skating": {
+        "m_j": -0.5892193059760477,
+        "m_capped": -0.5892193059760477,
+        "q_lcb": 0.16861103260019006,
+        "D_j": 0.018244867464187853,
+        "std_e": 0.6848305038070468,
+        "support_distance": 0.03123021125793457,
+        "d_ood": 0.0,
+        "negative_margin": 0.5892193059760477
+      },
+      "google_barkour_vb_test_steady_clean_02#tilt_collapse": {
+        "m_j": -0.551088265432223,
+        "m_capped": -0.551088265432223,
+        "q_lcb": 0.177406930670669,
+        "D_j": 0.0094489693937089,
+        "std_e": 0.48276315935145425,
+        "support_distance": 0.007569551467895508,
+        "d_ood": 0.0,
+        "negative_margin": 0.551088265432223
+      },
+      "google_barkour_vb_test_steady_clean_03#jitter": {
+        "m_j": -0.5582596795384819,
+        "m_capped": -0.5582596795384819,
+        "q_lcb": 0.20465060460070095,
+        "D_j": 0.0,
+        "std_e": 0.8318761679510683,
+        "support_distance": 0.013337254524230957,
+        "d_ood": 0.0,
+        "negative_margin": 0.5582596795384819
+      },
+      "google_barkour_vb_test_steady_clean_03#skating": {
+        "m_j": -0.3913592934306316,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.2585225253821741,
+        "D_j": 0.0,
+        "std_e": 0.6624426501256252,
+        "support_distance": 0.0273590087890625,
+        "d_ood": 0.0,
+        "negative_margin": 0.3913592934306316
+      },
+      "google_barkour_vb_test_steady_clean_03#tilt_collapse": {
+        "m_j": -0.5934195723225802,
+        "m_capped": -0.5934195723225802,
+        "q_lcb": 0.16036732046311805,
+        "D_j": 0.02648857960125986,
+        "std_e": 0.4677295040966749,
+        "support_distance": 0.004887759685516357,
+        "d_ood": 0.0,
+        "negative_margin": 0.5934195723225802
+      },
+      "google_barkour_vb_test_steady_clean_04#jitter": {
+        "m_j": -0.42938537522730197,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.2587280786269275,
+        "D_j": 0.0,
+        "std_e": 0.7272227267878488,
+        "support_distance": 0.005388140678405762,
+        "d_ood": 0.0,
+        "negative_margin": 0.42938537522730197
+      },
+      "google_barkour_vb_test_steady_clean_04#skating": {
+        "m_j": -0.5800585848532825,
+        "m_capped": -0.5800585848532825,
+        "q_lcb": 0.17111535899842858,
+        "D_j": 0.015740541065949326,
+        "std_e": 0.685500678512861,
+        "support_distance": 0.02759552001953125,
+        "d_ood": 0.0,
+        "negative_margin": 0.5800585848532825
+      },
+      "google_barkour_vb_test_steady_clean_04#tilt_collapse": {
+        "m_j": -0.5474649421912686,
+        "m_capped": -0.5474649421912686,
+        "q_lcb": 0.17966989473643988,
+        "D_j": 0.007186005327938033,
+        "std_e": 0.5240538175502433,
+        "support_distance": 0.026784658432006836,
+        "d_ood": 0.0,
+        "negative_margin": 0.5474649421912686
+      },
+      "google_barkour_vb_test_steady_clean_05#jitter": {
+        "m_j": -0.5802139772841329,
+        "m_capped": -0.5802139772841329,
+        "q_lcb": 0.1963663997157112,
+        "D_j": 0.0,
+        "std_e": 0.7612714384490331,
+        "support_distance": 0.017222225666046143,
+        "d_ood": 0.0,
+        "negative_margin": 0.5802139772841329
+      },
+      "google_barkour_vb_test_steady_clean_05#skating": {
+        "m_j": -0.866389913477414,
+        "m_capped": -0.866389913477414,
+        "q_lcb": 0.08177882184156597,
+        "D_j": 0.10507707822281194,
+        "std_e": 0.582392622280926,
+        "support_distance": 0.037040114402770996,
+        "d_ood": 0.0,
+        "negative_margin": 0.866389913477414
+      },
+      "google_barkour_vb_test_steady_clean_05#tilt_collapse": {
+        "m_j": -0.5060534713705848,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.21704997253089653,
+        "D_j": 0.0,
+        "std_e": 0.6924011181875505,
+        "support_distance": 0.017917871475219727,
+        "d_ood": 0.0,
+        "negative_margin": 0.5060534713705848
+      },
+      "google_barkour_vb_test_steady_clean_06#jitter": {
+        "m_j": -0.6126932364861242,
+        "m_capped": -0.6126932364861242,
+        "q_lcb": 0.18499933028718515,
+        "D_j": 0.001856569777192757,
+        "std_e": 0.8176354679549154,
+        "support_distance": 0.016306400299072266,
+        "d_ood": 0.0,
+        "negative_margin": 0.6126932364861242
+      },
+      "google_barkour_vb_test_steady_clean_06#skating": {
+        "m_j": -0.7427591084922233,
+        "m_capped": -0.7427591084922233,
+        "q_lcb": 0.11596009192150825,
+        "D_j": 0.07089580814286967,
+        "std_e": 0.7325161398084016,
+        "support_distance": 0.028689265251159668,
+        "d_ood": 0.0,
+        "negative_margin": 0.7427591084922233
+      },
+      "google_barkour_vb_test_steady_clean_06#tilt_collapse": {
+        "m_j": -0.5786919267951369,
+        "m_capped": -0.5786919267951369,
+        "q_lcb": 0.16949018999245194,
+        "D_j": 0.01736571007192597,
+        "std_e": 0.5005233994741389,
+        "support_distance": 0.010571599006652832,
+        "d_ood": 0.0,
+        "negative_margin": 0.5786919267951369
+      },
+      "google_barkour_vb_test_transitional_clean_00#jitter": {
+        "m_j": -0.774800430580971,
+        "m_capped": -0.774800430580971,
+        "q_lcb": 0.11101516960657894,
+        "D_j": 0.10261423587799073,
+        "std_e": 0.8908506118278402,
+        "support_distance": 0.2989733815193176,
+        "d_ood": 0.10261423587799073,
+        "negative_margin": 0.774800430580971
+      },
+      "google_barkour_vb_test_transitional_clean_00#skating": {
+        "m_j": -0.9562745440675824,
+        "m_capped": -0.9562745440675824,
+        "q_lcb": 0.021200732361704246,
+        "D_j": 0.14941403535422063,
+        "std_e": 0.7499835580062664,
+        "support_distance": 0.3145381808280945,
+        "d_ood": 0.11817903518676759,
+        "negative_margin": 0.9562745440675824
+      },
+      "google_barkour_vb_test_transitional_clean_00#tilt_collapse": {
+        "m_j": -0.7781440043147188,
+        "m_capped": -0.7781440043147188,
+        "q_lcb": 0.030588168533459508,
+        "D_j": 0.0936921537059334,
+        "std_e": 0.6678436477060542,
+        "support_distance": 0.2682037353515625,
+        "d_ood": 0.0718445897102356,
+        "negative_margin": 0.7781440043147188
+      },
+      "google_barkour_vb_test_transitional_clean_01#jitter": {
+        "m_j": -0.7468355305438286,
+        "m_capped": -0.7468355305438286,
+        "q_lcb": 0.1034025016879806,
+        "D_j": 0.0702271580696106,
+        "std_e": 0.8904905278750064,
+        "support_distance": 0.2665863037109375,
+        "d_ood": 0.0702271580696106,
+        "negative_margin": 0.7468355305438286
+      },
+      "google_barkour_vb_test_transitional_clean_01#skating": {
+        "m_j": -0.6634967988930336,
+        "m_capped": -0.6634967988930336,
+        "q_lcb": 0.092862226458004,
+        "D_j": 0.11083580255508424,
+        "std_e": 0.6200116696147088,
+        "support_distance": 0.30719494819641113,
+        "d_ood": 0.11083580255508424,
+        "negative_margin": 0.6634967988930336
+      },
+      "google_barkour_vb_test_transitional_clean_01#tilt_collapse": {
+        "m_j": -0.6753568356756342,
+        "m_capped": -0.6753568356756342,
+        "q_lcb": 0.030162032147404247,
+        "D_j": 0.022273700381753046,
+        "std_e": 0.605523270268869,
+        "support_distance": 0.14572739601135254,
+        "d_ood": 0.0,
+        "negative_margin": 0.6753568356756342
+      },
+      "google_barkour_vb_test_transitional_clean_02#jitter": {
+        "m_j": -0.6810232774649381,
+        "m_capped": -0.6810232774649381,
+        "q_lcb": 0.12675157274559937,
+        "D_j": 0.0690098524093628,
+        "std_e": 0.8444464675145528,
+        "support_distance": 0.2653689980506897,
+        "d_ood": 0.0690098524093628,
+        "negative_margin": 0.6810232774649381
+      },
+      "google_barkour_vb_test_transitional_clean_02#skating": {
+        "m_j": -0.9019933216875116,
+        "m_capped": -0.9019933216875116,
+        "q_lcb": 0.03020273559699434,
+        "D_j": 0.1408824915801427,
+        "std_e": 0.7441568852117864,
+        "support_distance": 0.31500864028930664,
+        "d_ood": 0.11864949464797975,
+        "negative_margin": 0.9019933216875116
+      },
+      "google_barkour_vb_test_transitional_clean_02#tilt_collapse": {
+        "m_j": -0.7411389280314384,
+        "m_capped": -0.7411389280314384,
+        "q_lcb": 0.03169391378626141,
+        "D_j": 0.0669642194081791,
+        "std_e": 0.6496409652098958,
+        "support_distance": 0.2425815463066101,
+        "d_ood": 0.046222400665283214,
+        "negative_margin": 0.7411389280314384
+      },
+      "google_barkour_vb_test_transitional_clean_03#jitter": {
+        "m_j": -0.6819260820418893,
+        "m_capped": -0.6819260820418893,
+        "q_lcb": 0.11742418989430929,
+        "D_j": 0.04398752450942994,
+        "std_e": 0.8308276143342883,
+        "support_distance": 0.24034667015075684,
+        "d_ood": 0.04398752450942994,
+        "negative_margin": 0.6819260820418893
+      },
+      "google_barkour_vb_test_transitional_clean_03#skating": {
+        "m_j": -0.9155533870614339,
+        "m_capped": -0.9155533870614339,
+        "q_lcb": 0.01694697668387531,
+        "D_j": 0.15832827820703738,
+        "std_e": 0.4091089822891966,
+        "support_distance": 0.3191986680030823,
+        "d_ood": 0.12283952236175538,
+        "negative_margin": 0.9155533870614339
+      },
+      "google_barkour_vb_test_transitional_clean_03#tilt_collapse": {
+        "m_j": -0.6779167071459107,
+        "m_capped": -0.6779167071459107,
+        "q_lcb": 0.08268019676870887,
+        "D_j": 0.07427121400833131,
+        "std_e": 0.70718343835456,
+        "support_distance": 0.2706303596496582,
+        "d_ood": 0.07427121400833131,
+        "negative_margin": 0.6779167071459107
+      },
+      "unitree_go1_test_steady_clean_00#jitter": {
+        "m_j": -0.302176101316587,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3098668589371329,
+        "D_j": 0.0,
+        "std_e": 0.6552733168448245,
+        "support_distance": 0.008667469024658203,
+        "d_ood": 0.0,
+        "negative_margin": 0.302176101316587
+      },
+      "unitree_go1_test_steady_clean_00#skating": {
+        "m_j": -0.6289012802087438,
+        "m_capped": -0.6289012802087438,
+        "q_lcb": 0.15230584700462554,
+        "D_j": 0.03455005305975237,
+        "std_e": 0.8144032576142567,
+        "support_distance": 0.0283510684967041,
+        "d_ood": 0.0,
+        "negative_margin": 0.6289012802087438
+      },
+      "unitree_go1_test_steady_clean_00#tilt_collapse": {
+        "m_j": -0.7783110516559247,
+        "m_capped": -0.7783110516559247,
+        "q_lcb": 0.10541783779820212,
+        "D_j": 0.0814380622661758,
+        "std_e": 0.6431956914484908,
+        "support_distance": 0.008100628852844238,
+        "d_ood": 0.0,
+        "negative_margin": 0.7783110516559247
+      },
+      "unitree_go1_test_steady_clean_01#jitter": {
+        "m_j": -0.42701832979774207,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.2414036434525505,
+        "D_j": 0.0,
+        "std_e": 0.6666976782783007,
+        "support_distance": 0.02396702766418457,
+        "d_ood": 0.0,
+        "negative_margin": 0.42701832979774207
+      },
+      "unitree_go1_test_steady_clean_01#skating": {
+        "m_j": -0.7066640111876957,
+        "m_capped": -0.7066640111876957,
+        "q_lcb": 0.12428674904414093,
+        "D_j": 0.06256915102023698,
+        "std_e": 0.8568939376881707,
+        "support_distance": 0.03037363290786743,
+        "d_ood": 0.0,
+        "negative_margin": 0.7066640111876957
+      },
+      "unitree_go1_test_steady_clean_01#tilt_collapse": {
+        "m_j": -0.43089763764019334,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.23937039099282412,
+        "D_j": 0.0,
+        "std_e": 0.6515132399155774,
+        "support_distance": 0.008021771907806396,
+        "d_ood": 0.0,
+        "negative_margin": 0.43089763764019334
+      },
+      "unitree_go1_test_steady_clean_02#jitter": {
+        "m_j": -0.28773244172638207,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.31867305058063794,
+        "D_j": 0.0,
+        "std_e": 0.6486314210999836,
+        "support_distance": 0.006444394588470459,
+        "d_ood": 0.0,
+        "negative_margin": 0.28773244172638207
+      },
+      "unitree_go1_test_steady_clean_02#skating": {
+        "m_j": -0.6738126468328666,
+        "m_capped": -0.6738126468328666,
+        "q_lcb": 0.13494479435619844,
+        "D_j": 0.05191110570817947,
+        "std_e": 0.880010709260024,
+        "support_distance": 0.028511881828308105,
+        "d_ood": 0.0,
+        "negative_margin": 0.6738126468328666
+      },
+      "unitree_go1_test_steady_clean_02#tilt_collapse": {
+        "m_j": -0.41000868722086437,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.2499790281225345,
+        "D_j": 0.0,
+        "std_e": 0.6313201120853498,
+        "support_distance": 0.012464582920074463,
+        "d_ood": 0.0,
+        "negative_margin": 0.41000868722086437
+      },
+      "unitree_go1_test_steady_clean_03#jitter": {
+        "m_j": -0.3293085160796972,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.2942606469782892,
+        "D_j": 0.0,
+        "std_e": 0.638494457627392,
+        "support_distance": 0.007163941860198975,
+        "d_ood": 0.0,
+        "negative_margin": 0.3293085160796972
+      },
+      "unitree_go1_test_steady_clean_03#skating": {
+        "m_j": -0.7205479154939947,
+        "m_capped": -0.7205479154939947,
+        "q_lcb": 0.1195983102825814,
+        "D_j": 0.06725758978179651,
+        "std_e": 0.8521637017859339,
+        "support_distance": 0.030911743640899658,
+        "d_ood": 0.0,
+        "negative_margin": 0.7205479154939947
+      },
+      "unitree_go1_test_steady_clean_03#tilt_collapse": {
+        "m_j": -0.26658437010216735,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.3308665794704135,
+        "D_j": 0.0,
+        "std_e": 0.613433641876078,
+        "support_distance": 0.009401798248291016,
+        "d_ood": 0.0,
+        "negative_margin": 0.26658437010216735
+      },
+      "unitree_go1_test_steady_clean_04#jitter": {
+        "m_j": -0.3469356059113857,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.2840880902059689,
+        "D_j": 0.0,
+        "std_e": 0.6271823411615318,
+        "support_distance": 0.01708078384399414,
+        "d_ood": 0.0,
+        "negative_margin": 0.3469356059113857
+      },
+      "unitree_go1_test_steady_clean_04#skating": {
+        "m_j": -0.8073152326610921,
+        "m_capped": -0.8073152326610921,
+        "q_lcb": 0.09672648431034991,
+        "D_j": 0.090129415754028,
+        "std_e": 0.8144656701391584,
+        "support_distance": 0.033336639404296875,
+        "d_ood": 0.0,
+        "negative_margin": 0.8073152326610921
+      },
+      "unitree_go1_test_steady_clean_04#tilt_collapse": {
+        "m_j": -0.3987883042192921,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.25571761331086,
+        "D_j": 0.0,
+        "std_e": 0.6683176538466726,
+        "support_distance": 0.012253284454345703,
+        "d_ood": 0.0,
+        "negative_margin": 0.3987883042192921
+      },
+      "unitree_go1_test_steady_clean_05#jitter": {
+        "m_j": -0.43761253154896945,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.23620047388843912,
+        "D_j": 0.0,
+        "std_e": 0.6365669204117197,
+        "support_distance": 0.01634150743484497,
+        "d_ood": 0.0,
+        "negative_margin": 0.43761253154896945
+      },
+      "unitree_go1_test_steady_clean_05#skating": {
+        "m_j": -0.7336599750715287,
+        "m_capped": -0.7336599750715287,
+        "q_lcb": 0.11827679803442505,
+        "D_j": 0.06857910202995286,
+        "std_e": 0.870244105506965,
+        "support_distance": 0.025498151779174805,
+        "d_ood": 0.0,
+        "negative_margin": 0.7336599750715287
+      },
+      "unitree_go1_test_steady_clean_05#tilt_collapse": {
+        "m_j": -0.8514046196764274,
+        "m_capped": -0.8514046196764274,
+        "q_lcb": 0.08726388044868567,
+        "D_j": 0.09959201961569224,
+        "std_e": 0.6633944668622864,
+        "support_distance": 0.012368202209472656,
+        "d_ood": 0.0,
+        "negative_margin": 0.8514046196764274
+      },
+      "unitree_go1_test_steady_clean_06#jitter": {
+        "m_j": -0.32044727882839447,
+        "m_capped": -0.5070418079394158,
+        "q_lcb": 0.2992246401363842,
+        "D_j": 0.0,
+        "std_e": 0.6321824606226899,
+        "support_distance": 0.009672701358795166,
+        "d_ood": 0.0,
+        "negative_margin": 0.32044727882839447
+      },
+      "unitree_go1_test_steady_clean_06#skating": {
+        "m_j": -0.7017515906211557,
+        "m_capped": -0.7017515906211557,
+        "q_lcb": 0.127587542940129,
+        "D_j": 0.05926835712424891,
+        "std_e": 0.8214824455491222,
+        "support_distance": 0.02905505895614624,
+        "d_ood": 0.0,
+        "negative_margin": 0.7017515906211557
+      },
+      "unitree_go1_test_steady_clean_06#tilt_collapse": {
+        "m_j": -0.6807824403231922,
+        "m_capped": -0.6807824403231922,
+        "q_lcb": 0.13535226063087444,
+        "D_j": 0.05150363943350347,
+        "std_e": 0.5909229756916017,
+        "support_distance": 0.008032679557800293,
+        "d_ood": 0.0,
+        "negative_margin": 0.6807824403231922
+      },
+      "unitree_go1_test_transitional_clean_00#jitter": {
+        "m_j": -0.49221921698678195,
+        "m_capped": -0.4982654778329939,
+        "q_lcb": 0.13510432499563518,
+        "D_j": 0.015224051475524913,
+        "std_e": 0.6831591688697157,
+        "support_distance": 0.2115831971168518,
+        "d_ood": 0.015224051475524913,
+        "negative_margin": 0.49221921698678195
+      },
+      "unitree_go1_test_transitional_clean_00#skating": {
+        "m_j": -0.9742954383588713,
+        "m_capped": -0.9742954383588713,
+        "q_lcb": 0.01690870766953914,
+        "D_j": 0.1417098504249563,
+        "std_e": 0.755544260484469,
+        "support_distance": 0.30254197120666504,
+        "d_ood": 0.10618282556533815,
+        "negative_margin": 0.9742954383588713
+      },
+      "unitree_go1_test_transitional_clean_00#tilt_collapse": {
+        "m_j": -0.6206409378090738,
+        "m_capped": -0.6206409378090738,
+        "q_lcb": 0.08860065413721178,
+        "D_j": 0.045314502716064464,
+        "std_e": 0.6909836650170053,
+        "support_distance": 0.24167364835739136,
+        "d_ood": 0.045314502716064464,
+        "negative_margin": 0.6206409378090738
+      },
+      "unitree_go1_test_transitional_clean_01#jitter": {
+        "m_j": -0.6963779537841785,
+        "m_capped": -0.6963779537841785,
+        "q_lcb": 0.07437240198033394,
+        "D_j": 0.07060785293579103,
+        "std_e": 0.7473457199532568,
+        "support_distance": 0.2669669985771179,
+        "d_ood": 0.07060785293579103,
+        "negative_margin": 0.6963779537841785
+      },
+      "unitree_go1_test_transitional_clean_01#skating": {
+        "m_j": -0.9464748937571574,
+        "m_capped": -0.9464748937571574,
+        "q_lcb": 0.019019071568396377,
+        "D_j": 0.12941799991950115,
+        "std_e": 0.7648797696731775,
+        "support_distance": 0.29236048460006714,
+        "d_ood": 0.09600133895874025,
+        "negative_margin": 0.9464748937571574
+      },
+      "unitree_go1_test_transitional_clean_01#tilt_collapse": {
+        "m_j": -0.7543003902041034,
+        "m_capped": -0.7543003902041034,
+        "q_lcb": 0.06074412950106426,
+        "D_j": 0.09027822017669679,
+        "std_e": 0.7151051554362852,
+        "support_distance": 0.2866373658180237,
+        "d_ood": 0.09027822017669679,
+        "negative_margin": 0.7543003902041034
+      },
+      "unitree_go1_test_transitional_clean_02#jitter": {
+        "m_j": -0.5237885004870056,
+        "m_capped": -0.5237885004870056,
+        "q_lcb": 0.12826748724880108,
+        "D_j": 0.054352593421936046,
+        "std_e": 0.7225853492830464,
+        "support_distance": 0.25071173906326294,
+        "d_ood": 0.054352593421936046,
+        "negative_margin": 0.5237885004870056
+      },
+      "unitree_go1_test_transitional_clean_02#skating": {
+        "m_j": -0.9117479721736046,
+        "m_capped": -0.9117479721736046,
+        "q_lcb": 0.024476478718970237,
+        "D_j": 0.12018457891776153,
+        "std_e": 0.8777456282473262,
+        "support_distance": 0.28858447074890137,
+        "d_ood": 0.09222532510757447,
+        "negative_margin": 0.9117479721736046
+      },
+      "unitree_go1_test_transitional_clean_02#tilt_collapse": {
+        "m_j": -0.8343069138998269,
+        "m_capped": -0.8343069138998269,
+        "q_lcb": 0.024194330020184066,
+        "D_j": 0.0660819596073619,
+        "std_e": 0.729879149938511,
+        "support_distance": 0.23419970273971558,
+        "d_ood": 0.03784055709838868,
+        "negative_margin": 0.8343069138998269
+      },
+      "unitree_go1_test_transitional_clean_03#jitter": {
+        "m_j": -0.5018618890318178,
+        "m_capped": -0.5018618890318178,
+        "q_lcb": 0.13197710244296668,
+        "D_j": 0.025255632400512706,
+        "std_e": 0.6894744179550752,
+        "support_distance": 0.2216147780418396,
+        "d_ood": 0.025255632400512706,
+        "negative_margin": 0.5018618890318178
+      },
+      "unitree_go1_test_transitional_clean_03#skating": {
+        "m_j": -0.844813436866048,
+        "m_capped": -0.844813436866048,
+        "q_lcb": 0.034849969171781424,
+        "D_j": 0.10568054618666055,
+        "std_e": 0.8429611930395456,
+        "support_distance": 0.2844539284706116,
+        "d_ood": 0.08809478282928468,
+        "negative_margin": 0.844813436866048
+      },
+      "unitree_go1_test_transitional_clean_03#tilt_collapse": {
+        "m_j": -0.7937390981068976,
+        "m_capped": -0.7937390981068976,
+        "q_lcb": 0.02377790801965861,
+        "D_j": 0.028657824509498685,
+        "std_e": 0.6922898509522561,
+        "support_distance": 0.15769445896148682,
+        "d_ood": 0.0,
+        "negative_margin": 0.7937390981068976
+      }
+    }
+  },
+  "elapsed_seconds": 2117.153
+}

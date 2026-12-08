@@ -1,0 +1,23 @@
+{
+  "repo_id": "facebook/vjepa2-vitl-fpc64-256",
+  "local_dir": "d:\\CursorRepos\\PLUSD\\models\\vjepa2-vitl-fpc64-256",
+  "config_class": "VJEPA2Config",
+  "dummy_input_keys": {
+    "pixel_values_videos": [
+      1,
+      16,
+      3,
+      256,
+      256
+    ]
+  },
+  "last_hidden_state_shape": [
+    1,
+    2048,
+    1024
+  ],
+  "last_hidden_state_dtype": "torch.float16",
+  "has_nan": false,
+  "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "vram_peak_mb": 685.77
+}
